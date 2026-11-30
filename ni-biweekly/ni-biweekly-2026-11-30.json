@@ -1,0 +1,257 @@
+{
+  "issue": 11,
+  "generated_at": "2026-11-30T18:30:23.357711Z",
+  "date_range": {
+    "start": "Nov 16, 2026",
+    "end": "Nov 30, 2026"
+  },
+  "paper_count": 11,
+  "config": {
+    "sources": [
+      "pubmed",
+      "cinahl"
+    ],
+    "summary_style": "2-3_sentences",
+    "topics": [
+      "Clinical Decision Support",
+      "NLP & Generative AI",
+      "AI Ethics & Governance",
+      "EHR & Workflows",
+      "Workforce & Education",
+      "Patient-Facing AI",
+      "AI Methods & Evaluation",
+      "Other / Unclassified"
+    ],
+    "_comment": "NAIL Digest config — generated from AINurse-26 audience votes, July 10 2026",
+    "_sources_note": "Options: 'pubmed', 'arxiv', 'medrxiv', 'cinahl' ",
+    "_summary_style_note": "Options: '1_sentence' | '2-3_sentences' | 'structured' | 'ai_decides'",
+    "_topics_note": "Remove any topic to exclude it."
+  },
+  "synthesis": {
+    "overview": [
+      "This issue centers on nurse readiness for AI, with surveys of primary care nurses, Chinese registered nurses, new nurses at tertiary hospitals, and nursing faculty in Kazakhstan all examining attitudes, training gaps, and digital competence. A related thread looks at nursing students, with one study linking AI anxiety to career stress and another gathering student views on a clinical transition program. Beyond workforce questions, single papers test an LLM-powered simulated patient for triage training, a transformer model guiding psychiatric treatment strategies, machine learning for predicting postoperative shivering, and LLMs assisting qualitative coding in health research.",
+      "Papers dropped to 11 this issue (-3), and the leading topic shifted from AI Ethics & Governance to Workforce & Education, which rose from 4 to 8 papers while ethics and governance papers are absent this issue. Clinical Decision Support fell from 3 papers to 1, narrowing from readmission, sepsis, and delirium to postoperative shivering prediction. NLP & Generative AI continues with 1 paper, now focused on qualitative data analysis rather than generative AI attitudes or retrieval-augmented generation. Patient-Facing AI, present last issue, does not appear this issue."
+    ],
+    "themes": [
+      {
+        "name": "Nurse and faculty AI readiness",
+        "paper_ids": [
+          "43038192",
+          "cinahl:2",
+          "cinahl:4",
+          "cinahl:5",
+          "cinahl:15"
+        ]
+      },
+      {
+        "name": "Nursing student experience and training",
+        "paper_ids": [
+          "43068358",
+          "cinahl:14",
+          "cinahl:23"
+        ]
+      },
+      {
+        "name": "AI models for clinical prediction and decision support",
+        "paper_ids": [
+          "cinahl:1",
+          "cinahl:10"
+        ]
+      },
+      {
+        "name": "LLMs in research and education tools",
+        "paper_ids": [
+          "cinahl:19"
+        ]
+      }
+    ],
+    "deltas": {
+      "prev_issue": 10,
+      "papers": 11,
+      "papers_delta": -3,
+      "leading_topic": "Workforce & Education",
+      "prev_leading_topic": "AI Ethics & Governance",
+      "rising_topic": "Workforce & Education",
+      "rising_pp": 44,
+      "falling_topic": "AI Ethics & Governance",
+      "falling_pp": -29,
+      "flagged": 3,
+      "flagged_delta": -5
+    },
+    "generated_at": "2026-11-30T18:30:23.357564Z",
+    "model": "claude-sonnet-5"
+  },
+  "papers": [
+    {
+      "pmid": "43068358",
+      "title": "Large Language Model-Powered AI-Assisted Simulated Patient for Nursing Education: Quasi-Experimental Study.",
+      "abstract": "Large language model (LLM)-powered virtual patient systems are gaining popularity in nursing education but also face persistent challenges, such as hallucinations and role inconsistency. This paper reports the model architecture design, technical considerations, implementation challenges, and evaluation of an LLM-powered AI-assisted simulated-patient system integrated into a nursing triage simulation game. The system integrated a Unity-based game client, with GPT-4o hosted through Microsoft AI Foundry to support real-time simulated-patient dialogue in Traditional Chinese using Cantonese syntax. This developmental study comprised exploratory model selection, formative student feedback-informed enhancement from Version 1 to Version 2, development-stage script-fidelity evaluation, and evaluation of system usability and the Net Promoter Score in 2 tutorial cohorts of nursing students. Key technical contributions include a layered hallucination mitigation architecture that combines grounded prompt inclusion, few-shot conversational exemplars, negative role constraints, and calibrated model parameters. In the predefined script-fidelity evaluation, script-inconsistent responses occurred in 78 of 125 (62.4%) Version 1 outputs and 21 of 125 (16.8%) Version 2 outputs-an absolute difference of 45.6 percentage points. The implementation process also addresses stateless API memory management, cloud-based safety filter calibration for domain-specific clinical prompts, and prompt engineering strategies to prevent role drift and hidden scenario information leakage. GPT-4o was selected as the production model through exploratory development testing that considered script consistency, Cantonese-language suitability, response latency, technical reliability, deployment feasibility, cost considerations, and Unity integration compatibility; 45 of 50 (90%) assessed GPT-4o responses were rated fully script-consistent. This study demonstrates the development and real-world tutorial deployment of a Cantonese-language, LLM-powered simulated-patient system for nursing triage education. Integrating formative student feedback with structured technical debugging enabled iterative refinement of dialogue fidelity, role consistency, protected-information handling, and game interaction functions. The resulting Version 2 system provides a practical, contextually tailored approach to supporting scalable simulated-patient dialogue in nursing education.",
+      "authors": "Chan MCM, Hung DCK, Kwok TT, Wong JYH",
+      "journal": "JMIR nursing",
+      "pub_date": "Nov 2026",
+      "doi": "10.2196/98543",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43068358/",
+      "summary": "Researchers built an LLM-powered simulated-patient system using GPT-4o for a Cantonese-language nursing triage simulation, testing it with nursing students across two tutorial cohorts. After student feedback and technical refinements, script-inconsistent responses dropped from 62.4% in Version 1 to 16.8% in Version 2. This shows that layered prompt-engineering and iterative feedback can reduce hallucination and role drift, supporting more reliable AI-based simulated patients for nursing education.",
+      "flags": [],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "43038192",
+      "title": "Perception, acceptance, and preparedness regarding artificial intelligence among primary care nurses: A cross-sectional mixed-methods study.",
+      "abstract": "Artificial intelligence (AI) is expanding rapidly across healthcare, yet evidence on how primary care nurses perceive and are prepared for it remains scarce. This study aimed to evaluate the perception, acceptance, and preparedness regarding AI among primary care nurses, and to identify factors associated with its clinical use. A cross-sectional mixed-methods study was conducted in primary care services across Galicia (Spain), in both urban and rural settings. A convenience sample of 102 nurses completed the Shinners artificial intelligence perception (SHAIP) questionnaire, which assesses two dimensions: professional impact and preparedness. Internal consistency, exploratory factor analysis, and Firth-penalised logistic regression were used to analyse the data, and perceived barriers were explored through qualitative analysis of open-ended responses. The professional impact dimension obtained a mean of 3.98 on a five-point scale (95% confidence interval 3.87-4.10), whereas the preparedness dimension scored 2.33 on the refined three-item subscale (95% CI 2.17-2.50). A marked discrepancy emerged between high expectations for the future inclusion of AI in clinical work (mean 4.25) and low self-reported training received (mean 1.75). Although 19.6% reported clinical use of AI and 69.6% had received no prior instruction, 99.0% expressed interest in further education on the topic. Prior training was the only factor showing an exploratory independent association with the clinical use of AI (odds ratio 3.73; 95% confidence interval 1.37-10.54; p = 0.010). The main barriers reported were lack of knowledge (81.4%) and concerns regarding ethics and privacy (30.4%). Overall, a favourable professional attitude towards AI contrasted with limited technical preparedness among primary care nurses. Structured educational programmes and clear ethical frameworks may support the safe integration of AI into nursing practice.",
+      "authors": "Vences Garrido A, Vicario-Merino Á, Buerba Díaz A",
+      "journal": "PloS one",
+      "pub_date": "2026",
+      "doi": "10.1371/journal.pone.0350702",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43038192/",
+      "summary": "This cross-sectional study surveyed 102 primary care nurses in Galicia, Spain, about their views on AI using the SHAIP questionnaire. Nurses showed positive attitudes toward AI's future role in practice but reported low preparedness and training, with prior training linked to actual clinical use. Lack of knowledge and ethics/privacy concerns were the main barriers, pointing to a need for structured education and ethical guidance to support safe AI use in nursing.",
+      "flags": [],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "cinahl:1",
+      "title": "Exploring the Association of Dexmedetomidine in Reducing Postoperative Shivering After Off‐Pump Coronary Artery Bypass Graft: A Propensity‐Matched Real‐World Investigation and Machine Learning–Based Prediction.",
+      "abstract": "What is Known and Objective: Postoperative shivering is a frequent complication following surgery, but its characteristics and management after off‐pump coronary artery bypass graft (OPCABG) surgery remain inadequately studied. Currently, no consensus exists regarding the effectiveness of dexmedetomidine (DEX) for managing post‐OPCABG shivering. This study aimed to evaluate the effectiveness of intravenous DEX administration during anesthesia in preventing postoperative shivering and to develop a clinical nomogram model for predicting post‐OPCABG shivering using traditional regression and machine learning (ML) approaches. Methods: A single‐center retrospective cohort analysis was conducted on patients undergoing OPCABG surgery under general anesthesia. Participants were divided into two cohorts: DEX‐treated or routine anesthesia (RA) based on whether DEX was administered. Propensity score matching was employed to minimize group selection bias. The primary outcome was the incidence of postoperative shivering (defined as Crossley grade ≥ 3) within 24 h after surgery. Logistic regression and ML models, including Lasso regression (LASSO), random forest (RF), extreme gradient boosting (XGBoost), and support vector machine (SVM), were trained to predict shivering incidence. Results: Among 1213 eligible patients, 704 received RA and 509 received DEX. After propensity score matching, 509 patients were included in each cohort. The incidence of postoperative shivering (Crossley grade ≥ 3) was significantly lower in the DEX cohort (100/509, 19.6%) compared to the RA cohort (139/509, 27.3%) (odds ratio [OR]: 0.652, 95% confidence interval [CI]: 0.485–0.875; p = 0.005). The final conventional logistic regression prediction model retained seven predictors for post‐OPCABG shivering: patient age, ASA classification, body mass index, diabetes, DEX treatment, surgery duration, and lowest intraoperative temperature. The AUC for logistic regression was 0.765 in the training cohort and 0.724 in the internal validation cohort, comparable to the ML models (LASSO, RF, and XGBoost) but outperforming the SVM model (AUC = 0.661, p = 0.002 relative to logistic regression). What is New and Conclusion: Prophylactic DEX administration during OPCABG surgery was associated with a significantly lower incidence of postoperative shivering. Both logistic regression and ML algorithms showed feasible internal predictive performance for predicting shivering after OPCABG, with logistic regression demonstrating comparable performance to advanced ML models. Trial Registration: Chinese Clinical Trial Registry: ChiCTR2300077303",
+      "authors": "Li, Wang\n                Wei, Xue-Fei\n                Ma, Yingying\n                Li, Tian-shuo\n                Zhao, Yingzi\n                Tan, Qi\n                Chauhan, Anjali\n                Department of Anesthesiology, Shandong Provincial Hospital Affiliated to Shandong First Medical University, Jinan Shandong, 250021,, China, sph.com.cn",
+      "journal": "Journal of Clinical Pharmacy & Therapeutics",
+      "pub_date": "11/2",
+      "doi": "",
+      "pubmed_url": "https://scholar.google.com/scholar?q=Exploring%20the%20Association%20of%20Dexmedetomidine%20in%20Reducing%20Postoperative%20Shivering%20After%20Off%E2%80%90Pump%20Coronary%20Artery%20Bypass%20Graft%3A%20A%20Propensity%E2%80%90Matched%20Real%E2%80%90World%20Investigation%20and%20Machine%20Learning%E2%80%93Based%20Prediction.",
+      "source": "CINAHL",
+      "summary": "This retrospective study looked at patients having off-pump coronary artery bypass surgery, comparing those who got dexmedetomidine during anesthesia to those who didn't. Patients who received dexmedetomidine had a lower rate of postoperative shivering, and a prediction model using patient factors like age, BMI, and surgery duration performed similarly whether built with standard statistics or machine learning. These findings could help identify patients at risk for shivering and support informatics tools for predicting postoperative complications.",
+      "flags": [],
+      "topic": "Clinical Decision Support",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "cinahl:2",
+      "title": "Towards a Model of Digital Competence for the Care Workforce: A Scoping Review of Review‐Level Evidence.",
+      "abstract": "Background: Digital competence is key to lifelong learning and essential to the care workforce profession. However, it remains inconsistently defined, variably operationalised and unevenly embedded across education, organisational and policy contexts, limiting its application for workforce development in digitally enabled care systems. This scoping review of evidence aimed to map and synthesise review‐level evidence on digital competence across the care workforce, addressing how digital competence is conceptualised, the competencies identified and how they are structured, and gaps and implications for workforce development, policy and research. Methods: A systematic search of PubMed, CINAHL and Scopus was conducted to identify review‐level studies published between 2020 and 2025. Nineteen reviews met the inclusion criteria. Data were extracted and synthesised using descriptive and thematic approaches in accordance with scoping review methodology. Results: Digital competence was conceptualised variably as a multidimensional construct, domain‐based capability frameworks or inferred through related constructs such as digital literacy, readiness and capability. Five digital competence domains were identified: foundational digital and informatics literacy; integration into care workflows and systems; emerging and advanced digital systems; data governance, privacy and regulatory literacy; and person‐centred and relational practice. The most consistent gap was the absence of a coordinated, standardised and system‐level approach to digital competence development, with recommendations converging on embedding digital competencies into curricula, competence frameworks, governance systems, policy, accreditation and ongoing evaluation. Conclusion: Digital competence for the care workforce demonstrates increasing conceptual convergence but remains fragmented in implementation. Addressing this gap requires integrated, system‐level approaches that align workforce development with organisational and policy contexts. The five‐domain model of digital competence for the care workforce proposed in this review provides a foundation for more coherent and scalable approaches to digital competence development.",
+      "authors": "Krahe, Michelle A.\n                Liang, Zhanming\n                Montgomery, Jasmine\n                Godinho, Vinita\n                College of Medicine and Dentistry, James Cook University, Cairns Queensland,, Australia, jcu.edu.au",
+      "journal": "Health & Social Care in the Community",
+      "pub_date": "11/2",
+      "doi": "",
+      "pubmed_url": "https://scholar.google.com/scholar?q=Towards%20a%20Model%20of%20Digital%20Competence%20for%20the%20Care%20Workforce%3A%20A%20Scoping%20Review%20of%20Review%E2%80%90Level%20Evidence.",
+      "source": "CINAHL",
+      "summary": "This scoping review examined 19 review-level studies (2020–2025) on how digital competence is defined and structured across the care workforce. The authors found digital competence is described in varied ways but identified five common domains, from basic digital literacy to data governance and person-centred practice, while noting a lack of coordinated, system-level implementation. This proposed five-domain model offers nursing informatics a shared foundation for building curricula, competence frameworks, and policy.",
+      "flags": [
+        "population_unclear",
+        "setting_unclear"
+      ],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "cinahl:4",
+      "title": "Attitudes Towards Artificial Intelligence in Nursing and Associated Factors in a Multiregional Convenience Sample of Registered Nurses in China: An Online Cross‐Sectional Study.",
+      "abstract": "Aim: To examine attitudes towards the use of artificial intelligence technologies in nursing and associated factors among a convenience sample of registered nurses across multiple regions in China and to describe connections among individual attitude components. Background: Artificial intelligence is becoming increasingly embedded in nursing practice. As key users and implementers of these technologies, nurses' attitudes are critical to successful AI adoption. However, the factors associated with these distinct attitude dimensions and the connections among individual attitude components remain insufficiently understood. Design: A multiregional online cross‐sectional survey. Methods: From March 27 to April 1, 2026, 1828 registered nurses were recruited using convenience and snowball sampling through WeChat. Most participants were recruited from hospitals in Liaoning Province, particularly Shenyang, while 346 (18.9%) participants were from provinces or municipalities outside Liaoning. Data were collected using a confidential online questionnaire assessing AI attitudes, demographic and occupational characteristics, job demands, job resources (nursing work environment), external social resources (perceived social support) and technology‐related beliefs and emotional responses (general technophobia). An item‐level network analysis described conditional associations among the 15 attitude items. Univariate comparisons, Pearson correlations and separate multiple linear regression models characterised positive and negative attitudes and their associated factors. Results: The mean positive‐ and negative‐attitude scores were 33.12 ± 7.00 and 15.97 ± 5.60, respectively. In the item‐level network, 'I hope to acquire the skills needed to use artificial intelligence technologies' showed the highest expected influence centrality. In adjusted analyses, higher work environment scores (B = 0.090, 95% CI 0.065–0.115) and social support scores (B = 0.091, 95% CI 0.065–0.118) were associated with higher positive‐attitude scores. Higher general technophobia scores were associated with higher negative‐attitude scores (B = 0.122, 95% CI 0.105–0.139). The models explained modest proportions of variance (adjusted R2 = 0.123 and 0.136, respectively). Conclusions: Positive and negative attitudes towards AI showed distinct patterns of association in this multiregional convenience sample. The findings may inform further evaluation of the potential roles of nurses' learning needs, supportive work conditions and AI‐related concerns in nursing management. Implications for Nursing Management: Nursing managers may consider evaluating AI‐related education, clear ethical and operational guidance and supportive work environments as potential components of AI implementation strategies.",
+      "authors": "Sun, Xuange\n                Liu, Xu\n                Li, Chuang\n                Li, Min\n                Song, Qingbin\n                Department of Endocrinology and Metabolism, The First Hospital of China Medical University, Shenyang, China, cmu.edu.cn",
+      "journal": "Journal of Nursing Management",
+      "pub_date": "11/1",
+      "doi": "",
+      "pubmed_url": "https://scholar.google.com/scholar?q=Attitudes%20Towards%20Artificial%20Intelligence%20in%20Nursing%20and%20Associated%20Factors%20in%20a%20Multiregional%20Convenience%20Sample%20of%20Registered%20Nurses%20in%20China%3A%20An%20Online%20Cross%E2%80%90Sectional%20Study.",
+      "source": "CINAHL",
+      "summary": "This cross-sectional survey asked 1,828 registered nurses across multiple regions in China about their attitudes toward AI in nursing. Better work environments and stronger social support linked to more positive attitudes, while higher general technophobia linked to more negative attitudes, though the models explained only modest variance. This suggests nurse managers might support AI adoption through education, clear guidance, and supportive work conditions.",
+      "flags": [],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "cinahl:5",
+      "title": "Associations of Hospital Magnetism, Perceived Managerial Care, and Technology Acceptance With New Nurses' Artificial Intelligence Literacy: A Partially Longitudinal Study.",
+      "abstract": "Objective: To examine the associations between hospital magnetism (HM) and new nurses′ AI literacy (AIL) and to test the parallel indirect associations of perceived managerial care (PMC) and technology acceptance (TA). Methods: A three‐wave survey was conducted among 556 new nurses from 10 tertiary hospitals in China (September 2025–March 2026). HM was measured at T1, PMC, and TA at T2 and AIL at T3. PROCESS Model 6 was initially specified to test H4. Because PMC and TA were measured at the same time point, a mediator‐order sensitivity analysis was conducted; both the hypothesized and reversed serial orders yielded significant indirect effects, indicating that H4 was not supported. The parallel mediation model (PROCESS Model 4) was therefore adopted as the primary final interpretable and exploratory model. Analyses used 5000 individual‐level bootstrap samples in PROCESS for indirect effects, cluster‐robust standard errors (df = 9), and a separate hospital‐level cluster bootstrap for indirect effects, with Wild Cluster Bootstrap sensitivity analyses. Results: HM, PMC, TA, and AIL were significantly positively correlated. In the exploratory parallel mediation model, HM was directly associated with AIL (β = 0.177, 95% CI [0.082, 0.273]). In the individual‐level PROCESS bootstrap, significant indirect associations were found through PMC (indirect association = 0.322, 95% CI [0.260, 0.388]) and TA (indirect association = 0.092, 95% CI [0.040, 0.144]); the hospital‐level cluster bootstrap yielded similar results. Conclusion: Among new nurses in 10 tertiary general hospitals, HM was associated with AIL, both directly and indirectly through PMC and TA in an exploratory parallel mediation analysis. Serial mediation was not supported. These findings suggest that organizational factors, supportive management, and technology‐related perceptions may be relevant to AI‐related competencies among new nurses and may have implications for nursing workforce readiness in AI‐driven healthcare environments. The sample was limited to tertiary general hospitals; therefore, the findings should not be generalized to secondary or community hospitals without further validation. Implications for Nursing Management: Nursing managers in tertiary hospitals may consider strategies aimed at HM, supportive managerial practices, and TA in efforts related to AIL among new nurses. AI‐related training, continuous technical support, and resource provision may be relevant to developing a digitally competent nursing workforce. Future longitudinal or experimental studies including secondary and community hospitals are needed to confirm these associations.",
+      "authors": "Fu, Yongkang\n                Liu, Dongrun\n                Shi, Guiyan\n                Gui, Ying\n                Shao, Chunmei\n                Zhang, Huanhuan\n                Liu, Jie\n                Chen, Chaoran\n                Nursing Department of Huaihe Hospital, Henan University, Kaifeng, China, henu.edu.cn",
+      "journal": "Journal of Nursing Management",
+      "pub_date": "11/1",
+      "doi": "",
+      "pubmed_url": "https://scholar.google.com/scholar?q=Associations%20of%20Hospital%20Magnetism%2C%20Perceived%20Managerial%20Care%2C%20and%20Technology%20Acceptance%20With%20New%20Nurses%27%20Artificial%20Intelligence%20Literacy%3A%20A%20Partially%20Longitudinal%20Study.",
+      "source": "CINAHL",
+      "summary": "This three-wave survey followed 556 new nurses at 10 tertiary hospitals in China to see how hospital magnetism, perceived managerial care, and technology acceptance relate to AI literacy. Hospital magnetism was directly linked to AI literacy, and also linked to it through managerial care and technology acceptance separately (serial mediation was not supported). Findings suggest supportive management and technology-related perceptions may matter for building AI skills among new nurses, though results only apply to tertiary hospitals.",
+      "flags": [],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "cinahl:10",
+      "title": "A Simulation Study of Transformer‐Guided Sequential and Combination Treatment Strategies for Inpatient Aggression in Psychiatric Nursing.",
+      "abstract": "Objective: To establish a transformer‐based simulation framework for optimizing sequential and combination treatment strategies in narrative‐based psychiatric nursing and to benchmark its performance against ridge regression and GRU models. Methods: Synthetic patient cohorts (n = 1050 per module) were generated from a data‐generating process empirically calibrated on real‐world inpatient panel data (N = 389). An order module compared sequential psychological support and nurse–patient communication pathways (P then C vs. C then P); a combination module evaluated monotherapy versus combined treatment across four aggression profiles. A no‐oracle transformer (d_model = 64, nhead = 4) was trained alongside ridge regression and GRU under identical constraints. Three‐arm strategy simulation (transformer‐guided, rule‐based, and random) and Monte Carlo sensitivity analysis (21,000 runs) assessed robustness. Results: C then P consistently outperformed P then C (mean improvement 8.18 vs. 7.26; severe event rate 25.4% vs. 32.6%). In independent benchmarking, the transformer achieved the highest validation performance (R2 = 0.723, AUROC = 0.887), exceeding GRU (R2 = 0.655) and ridge (R2 = 0.277). In strategy simulation, transformer‐guided assignment yielded significantly greater improvement than all alternatives (p < 0.004). Sensitivity analysis confirmed the order module was robust (power > 80% at n ≥ 160 per arm), while the combination module was fragile (power 46%–57% at n = 200). Conclusion: The transformer architecture effectively models sequential treatment relationships, outperforming both linear and GRU baselines. The C then P strategy is robust and ready for prospective validation; combination treatment selection requires larger samples or improved models.",
+      "authors": "Lv, Yanqing\n                Zhong, Chenxi\n                Luo, Xia\n                Zeng, Fengxiang\n                Xie, Meiling\n                Deng, Yingfei\n                Sampaio, Francisco\n                The Fifth People's Hospital of Ganzhou City, No. 666, Dongjiangyuan Avenue Shuixi Town, Zhanggong District, Ganzhou 341000, , China",
+      "journal": "Perspectives in Psychiatric Care",
+      "pub_date": "11/2",
+      "doi": "",
+      "pubmed_url": "https://scholar.google.com/scholar?q=A%20Simulation%20Study%20of%20Transformer%E2%80%90Guided%20Sequential%20and%20Combination%20Treatment%20Strategies%20for%20Inpatient%20Aggression%20in%20Psychiatric%20Nursing.",
+      "source": "CINAHL",
+      "summary": "Researchers used simulated patient data to test a transformer-based model for guiding sequential and combination treatment strategies for inpatient aggression in psychiatric nursing. The model predicted outcomes better than ridge regression and GRU models, and found that communication-then-psychological-support order worked better than the reverse, though combination treatment results were less reliable with small samples. This suggests the order-based strategy may be ready for further testing, while combination treatment selection needs more data or better models.",
+      "flags": [
+        "population_unclear"
+      ],
+      "topic": "AI Methods & Evaluation",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "cinahl:14",
+      "title": "The effect of artificial intelligence anxiety on career stress among nursing students: Examining the mediating role of employment hope in AI-driven workforce transformation.",
+      "abstract": "Artificial intelligence is affecting healthcare systems and, consequently, nursing, creating significant changes. This transformation may generate uncertainty regarding future career and employment opportunities and increase psychological pressure among nursing students.The purpose of this research is to examine the relationship between artificial intelligence anxiety, career stress, and employment hope among nursing students, and to develop and test a model to assess the compatibility and impact of these factors.Grounded in Career Construction Theory, this study implemented a cross-sectional design to assess the proposed model, drawing on the literature on technology anxiety and career uncertainty. Data were gathered through a Personal Information Form, the Artificial Intelligence Anxiety Scale, the Career Stress Scale, and the Employment Hope Scale. Following ethics approval, data were collected between September 25 and October 25, 2024 through face-to-face interviews with 380 students and analyzed using PROCESS macro Model 4 with 5000 bootstrap samples to test the mediation effect.A positive association was found between levels of nursing students’ artificial intelligence anxiety and their career stress, while a negative correlation was found between employment hope and both artificial intelligence anxiety and career stress. The study determined that artificial intelligence anxiety had a significant effect on career stress. Both the direct and indirect effects of artificial intelligence anxiety on career stress were found to be significant. Furthermore, employment hope was identified as a partial mediator in this relationship when incorporated into the model.The research model showed that increased artificial intelligence anxiety and career stress among nursing students had a negative effect on employment hope. Additionally, employment hope significantly mediated the relationship between artificial intelligence anxiety and career stress.",
+      "authors": "Özel, Hacer\n                Tiryaki Şen, Hanife\n                Dişsiz, Melike\n                Şendir, Merdiye\n                Hamidiye Faculty of Nursing,    448249   University of Health Sciences Turkey   , İstanbul, Türkiye",
+      "journal": "Work",
+      "pub_date": "Nov2",
+      "doi": "",
+      "pubmed_url": "https://scholar.google.com/scholar?q=The%20effect%20of%20artificial%20intelligence%20anxiety%20on%20career%20stress%20among%20nursing%20students%3A%20Examining%20the%20mediating%20role%20of%20employment%20hope%20in%20AI-driven%20workforce%20transformation.",
+      "source": "CINAHL",
+      "summary": "This cross-sectional study surveyed 380 nursing students to examine how AI anxiety relates to career stress and employment hope. Higher AI anxiety linked to more career stress and less employment hope, and employment hope partially explained the link between AI anxiety and career stress. These findings suggest nursing education may need to address AI-related anxiety to support students' career outlook.",
+      "flags": [],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "cinahl:15",
+      "title": "Assessment of Digital Competence of Nursing Faculty at Medical Universities in Kazakhstan Using the DigCompEdu Framework: A Cross‐Sectional Study.",
+      "abstract": "Background: Digital technologies are reshaping both health care and higher education, changing what nursing faculty are expected to teach, use, and model in contemporary clinical learning environments. In Kazakhstan, digital transformation has also become a national policy priority through initiatives such as 'Digital Kazakhstan' and 'Densaulyk'. Despite growing international attention to educators' digital competence, evidence focused specifically on nursing faculty in Kazakhstan remains limited. Purpose of the Study: The study aimed to assess self‐reported digital competence among nursing faculty at medical universities in Kazakhstan using a seven‐domain instrument adapted from DigCompEdu. Methods: Between November 2025 and March 2026, a cross‐sectional online survey was completed by 100 nursing faculties from six medical universities recruited through a census‐style invitation approach. The DigCompEdu CheckIn instrument was substantially adapted from 22 competencies across six domains to a 35‐item, seven‐domain instrument that included 13 literature‐informed items. All responses were recorded on a six‐point scale. Data were analysed in Python; the analysis comprised descriptive statistics, Cronbach's α, one‐way and Welch's ANOVA with Kruskal–Wallis and Spearman's rank correlation robustness checks and exploratory principal component analysis with k‐means clustering. Results: The overall composite score was M = 2.71 (SD = 0.81), which was approximately equivalent to the study‐defined basic band for descriptive purposes only. 'Teaching and learning' was the only domain in the advanced band as defined by the study (M = 3.54), whereas the lowest was 'innovative technologies/VR/AR/AI' (M = 2.00). The only factor measured that was statistically significantly associated with digital competence was age (F(4, 95) = 8.14, p < 0.001), with lower scores in the older age groups. None of the clinical practice, university affiliation, academic rank or teaching experience was statistically significant in the reported unadjusted analyses. In the unadjusted analysis, the education level was not statistically significant either. Analysis identified three exploratory profiles: 'Digital Traditionalists' (34%), 'Digital Integrators' (42%) and the 'Higher Scoring Faculty' profile (24%). Conclusion: Overall, the findings show meaningful variation in self‐reported digital competence among nursing faculty in Kazakhstan, with the clearest weaknesses in digital resources, assessment and emerging technologies. The exploratory profiles may be useful when planning differentiated faculty development activities. However, interpretation should remain cautious because the instrument was substantially adapted, competence was self‐reported, the sample was modest, and the cluster analysis was exploratory. Further validation is, therefore, needed before the instrument or profiles are used for formal evaluation or policy decisions.",
+      "authors": "Mamyrbekova, Makpal\n                Zhaxylykova, Gulnar\n                Kuanyshbayeva, Gaukhar\n                Saltabayeva, Ulbossyn\n                Almazan, Joseph\n                Kaushik, Shashank\n                Department of Nursing, Astana Medical University, Astana, Kazakhstan, amu.kz",
+      "journal": "Nursing Forum",
+      "pub_date": "11/2",
+      "doi": "",
+      "pubmed_url": "https://scholar.google.com/scholar?q=Assessment%20of%20Digital%20Competence%20of%20Nursing%20Faculty%20at%20Medical%20Universities%20in%20Kazakhstan%20Using%20the%20DigCompEdu%20Framework%3A%20A%20Cross%E2%80%90Sectional%20Study.",
+      "source": "CINAHL",
+      "summary": "This cross-sectional survey measured self-reported digital competence among 100 nursing faculty at six Kazakhstan medical universities, using an adapted DigCompEdu tool. Faculty scored strongest in teaching and learning but weakest in digital resources, assessment, and emerging technologies like VR/AR/AI; only age was linked to scores, with older faculty scoring lower. Findings suggest areas for faculty development, but the adapted tool, self-reported data, and small sample mean results need further validation before use in policy or evaluation.",
+      "flags": [],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "cinahl:19",
+      "title": "Application of Large Language Models in Qualitative Data Analysis Within Health Research: A Scoping Review.",
+      "abstract": "The integration of large language models (LLMs) into qualitative health research is rapidly advancing, yet their methodological utility and limitations remain underexplored. This scoping review systematically maps current LLM applications in this field, evaluates their performance across analytical stages, and identifies future research directions and challenges. Following the PRISMA-ScR checklist and Arksey and O’Malley’s framework, we systematically searched ten databases (Scopus, Cochrane Library, PubMed, Embase, CINAHL, Web of Science, China National Knowledge Infrastructure, Wanfang, China Biology Medicine, and VIP China Science and Technology Journal Database) for studies published between January 2017 and August 2025. Two independent reviewers screened records and extracted data, followed by descriptive synthesis and thematic analysis. From 8650 initial records, 17 empirical studies met the inclusion criteria. LLMs enhance qualitative analysis efficiency, with applications categorized into three dimensions: Qualitative Coding, Theme Generation, and Meaning-Making and Deep Interpretation. LLMs performed best in coding, automating repetitive tasks involving explicit content, and improving processing speed. However, their efficacy diminished in theme generation, where they struggled with category abstraction and lacked human-like logical rigor. In meaning-making, LLMs produced structured outputs but fell short in interpretive depth due to limited understanding of cultural nuances, metaphors, and contextual dependencies. This review highlights the promise of LLMs for optimizing qualitative analysis in health research, while acknowledging persistent challenges in interpreting nuanced sentiment, preventing hallucinations, and ensuring data ethics. We propose that LLMs currently serve as “augmentative tools” rather than “substitutes” for human researchers. Future research should prioritize model applicability in complex health contexts through human-in-the-loop approaches, alongside enhancing interpretative capacity and fostering reflexivity.",
+      "authors": "Yang, Qingyu\n                Ren, Yuwen\n                Zhou, Yunxian\n                School of Nursing,    70571   Zhejiang Chinese Medical University   , Hangzhou, Zhejiang, China",
+      "journal": "Qualitative Health Research",
+      "pub_date": "Nov2",
+      "doi": "",
+      "pubmed_url": "https://scholar.google.com/scholar?q=Application%20of%20Large%20Language%20Models%20in%20Qualitative%20Data%20Analysis%20Within%20Health%20Research%3A%20A%20Scoping%20Review.",
+      "source": "CINAHL",
+      "summary": "This scoping review examined 17 studies on how large language models (LLMs) support qualitative data analysis in health research. LLMs worked well for coding explicit content but struggled with theme generation and deeper interpretation involving cultural nuance or context. The authors suggest LLMs currently act as tools that assist, not replace, human researchers, pointing nursing informatics toward human-in-the-loop approaches for qualitative work.",
+      "flags": [
+        "population_unclear",
+        "setting_unclear"
+      ],
+      "topic": "NLP & Generative AI",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "cinahl:23",
+      "title": "Nursing Students' Perceptions of a '2 + 2' Nursing Clinical‐Based Collaborative Program: A Qualitative Study.",
+      "abstract": "Aim: Nursing students often experience difficulties transitioning into practice settings and are not fully equipped to adapt to diverse clinical situations during internships. Due to theory–practice incongruence, our university launched the '2 + 2' Nursing Clinical‐Based Collaborative Program (NCCP). This study aimed to explore nursing students' perceptions and attitudes toward the implementation of the '2 + 2' NCCP. Methods: A qualitative descriptive design was adopted. Participants were Year 2 nursing students enrolled in the '2 + 2' NCCP at the Zhuhai Campus of Zunyi Medical University. Stratified random sampling was used to select 12 students from each of four classes. Data were collected through semistructured face‐to‐face interviews in Chinese and analysed using inductive qualitative content analysis. Results: Data collection was completed in June 2023, and 39 participants were recruited, including 4 boys and 35 girls. The duration of the interviews ranged from 12 min to 30 min; the average time was 16.87 min. Three categories emerged from the analysis: (i) perceived strength and attractiveness; (ii) anticipated challenges and concerns; and (iii) expressed needs and suggestions. Each category had three subcategories. Conclusion: Nursing students perceived the 2 + 2 NCCP as potentially beneficial, while also expressing concerns about clinical transition, teaching quality and information provision. These findings provide preliminary insights into students' expectations and needs before entering the clinical phase and highlight areas for consideration in programme implementation.",
+      "authors": "Mu, Feng\n                Luo, Wenxin\n                Zhang, Minli\n                Li, Jinqiu\n                Kaushik, Shashank\n                Department of Obstetrics, Guangdong Provincial People's Hospital, Zhuhai Hospital (Jinwan Central Hospital of Zhuhai), Zhuhai Guangdong,, China, gdghospital.org.cn",
+      "journal": "Nursing Forum",
+      "pub_date": "11/1",
+      "doi": "",
+      "pubmed_url": "https://scholar.google.com/scholar?q=Nursing%20Students%27%20Perceptions%20of%20a%20%272%E2%80%89%2B%E2%80%892%27%20Nursing%20Clinical%E2%80%90Based%20Collaborative%20Program%3A%20A%20Qualitative%20Study.",
+      "source": "CINAHL",
+      "summary": "Researchers interviewed 39 Year 2 nursing students at a Chinese university about a new '2+2' clinical-based collaborative program designed to ease the transition from classroom to clinical practice. Students saw the program's strengths and appeal, but also raised concerns about clinical transition, teaching quality, and access to information, along with suggestions for improvement. These findings offer early insight into student expectations before entering clinical training, which can inform how the program is implemented.",
+      "flags": [],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    }
+  ]
+}

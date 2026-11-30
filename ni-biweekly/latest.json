@@ -1,37 +1,36 @@
 {
-  "issue": 10,
-  "filename": "ni-biweekly-2026-11-16.html",
+  "issue": 11,
+  "filename": "ni-biweekly-2026-11-30.html",
   "date_range": {
-    "start": "Nov 02, 2026",
-    "end": "Nov 16, 2026"
+    "start": "Nov 16, 2026",
+    "end": "Nov 30, 2026"
   },
-  "generated_at": "2026-11-16T14:57:39.795169Z",
-  "paper_count": 14,
-  "flag_count": 8,
+  "generated_at": "2026-11-30T18:30:23.357711Z",
+  "paper_count": 11,
+  "flag_count": 3,
   "topic_counts": {
-    "Clinical Decision Support": 3,
-    "AI Ethics & Governance": 4,
-    "NLP & Generative AI": 2,
-    "Workforce & Education": 4,
-    "Patient-Facing AI": 1
+    "Workforce & Education": 8,
+    "Clinical Decision Support": 1,
+    "AI Methods & Evaluation": 1,
+    "NLP & Generative AI": 1
   },
-  "teaser": "This issue centers on governance and ethics frameworks for AI in nursing, with four papers proposing lenses or models to guide accountability, oversight, and leadership as AI enters care and management settings. A second thread covers workforce AI literacy, from intern chatbot use to school nurse training to interprofessional simulation. Clinical decision support papers test prediction tools for readmission, sepsis, and delirium, each flagging limited or early-stage evidence. NLP papers examine generative AI attitudes and retrieval-augmented generation, both noting gaps between simulated testing and real clinical use.",
+  "teaser": "This issue centers on nurse readiness for AI, with surveys of primary care nurses, Chinese registered nurses, new nurses at tertiary hospitals, and nursing faculty in Kazakhstan all examining attitudes, training gaps, and digital competence. A related thread looks at nursing students, with one study linking AI anxiety to career stress and another gathering student views on a clinical transition program. Beyond workforce questions, single papers test an LLM-powered simulated patient for triage training, a transformer model guiding psychiatric treatment strategies, machine learning for predicting postoperative shivering, and LLMs assisting qualitative coding in health research.",
   "themes": [
     {
-      "name": "Governance and accountability frameworks",
-      "count": 4
+      "name": "Nurse and faculty AI readiness",
+      "count": 5
     },
     {
-      "name": "Workforce AI literacy and training",
-      "count": 4
-    },
-    {
-      "name": "Early-stage prediction tools needing more validation",
+      "name": "Nursing student experience and training",
       "count": 3
     },
     {
-      "name": "Generative AI adoption gaps between testing and practice",
+      "name": "AI models for clinical prediction and decision support",
       "count": 2
+    },
+    {
+      "name": "LLMs in research and education tools",
+      "count": 1
     }
   ]
 }

@@ -1,0 +1,718 @@
+{
+  "issue": 12,
+  "generated_at": "2026-12-15T00:44:02.846641Z",
+  "date_range": {
+    "start": "Dec 01, 2026",
+    "end": "Dec 15, 2026"
+  },
+  "paper_count": 39,
+  "config": {
+    "sources": [
+      "pubmed",
+      "cinahl"
+    ],
+    "summary_style": "2-3_sentences",
+    "topics": [
+      "Clinical Decision Support",
+      "NLP & Generative AI",
+      "AI Ethics & Governance",
+      "EHR & Workflows",
+      "Workforce & Education",
+      "Patient-Facing AI",
+      "AI Methods & Evaluation",
+      "Other / Unclassified"
+    ],
+    "_comment": "NAIL Digest config — generated from AINurse-26 audience votes, July 10 2026",
+    "_sources_note": "Options: 'pubmed', 'arxiv', 'medrxiv', 'cinahl' ",
+    "_summary_style_note": "Options: '1_sentence' | '2-3_sentences' | 'structured' | 'ai_decides'",
+    "_topics_note": "Remove any topic to exclude it."
+  },
+  "synthesis": {
+    "overview": [
+      "This issue is dominated by workforce and education papers, with 24 of 39 studies covering nursing student and nurse attitudes toward AI, literacy frameworks, and curriculum design. Several surveys link AI anxiety, digital leadership, and self-efficacy to career stress or critical thinking. A second thread covers clinical decision support tools, including predictive models for falls, fatigue, dysphagia care, and reverse triage, most still needing external validation. A smaller set of papers examines patient-facing chatbots for diabetes education and cancer pain, alongside ethics papers on shadow AI and authorship accountability.",
+      "Papers rose sharply to 39 this issue (+28), with Workforce & Education remaining the leading topic though its share fell relative to other growing areas. Clinical Decision Support expanded from 1 to 7 papers, now spanning fall prediction, fatigue models, dysphagia care, and triage review, a broader range than last issue's single postoperative shivering study. NLP & Generative AI grew from 1 to 3 papers, and AI Ethics & Governance returned after being absent last issue, now with 3 papers on shadow AI, triage ethics, and authorship. Patient-Facing AI also reappeared with 2 papers."
+    ],
+    "themes": [
+      {
+        "name": "Nurse and student attitudes toward AI",
+        "paper_ids": [
+          "43158344",
+          "43119491",
+          "43119486",
+          "43066553",
+          "43033004",
+          "42567076",
+          "42561658",
+          "42485878",
+          "cinahl:3",
+          "cinahl:17",
+          "cinahl:9"
+        ]
+      },
+      {
+        "name": "Curriculum and competency frameworks for AI literacy",
+        "paper_ids": [
+          "43119512",
+          "42580160",
+          "42580159",
+          "42537407",
+          "42497515",
+          "42520657",
+          "cinahl:11",
+          "cinahl:18",
+          "cinahl:24",
+          "42586890",
+          "42929064",
+          "42607370",
+          "42594486"
+        ]
+      },
+      {
+        "name": "Predictive and decision-support models in clinical care",
+        "paper_ids": [
+          "43165711",
+          "43149544",
+          "43134106",
+          "43131530",
+          "43131512",
+          "42971026",
+          "42517245",
+          "cinahl:21"
+        ]
+      },
+      {
+        "name": "Governance, ethics, and accountability for AI use",
+        "paper_ids": [
+          "43118180",
+          "42535866",
+          "cinahl:10",
+          "42528001"
+        ]
+      }
+    ],
+    "deltas": {
+      "prev_issue": 11,
+      "papers": 39,
+      "papers_delta": 28,
+      "leading_topic": "Workforce & Education",
+      "prev_leading_topic": "Workforce & Education",
+      "rising_topic": "Clinical Decision Support",
+      "rising_pp": 9,
+      "falling_topic": "Workforce & Education",
+      "falling_pp": -11,
+      "flagged": 22,
+      "flagged_delta": 19
+    },
+    "generated_at": "2026-12-15T00:44:02.846514Z",
+    "model": "claude-sonnet-5"
+  },
+  "papers": [
+    {
+      "pmid": "43165711",
+      "title": "Predictive Models for Early Detection of Adverse Health Outcomes in Primary Care Nursing: Scoping Review.",
+      "abstract": "Population aging, multimorbidity, and polypharmacy increase the risk of adverse health outcomes among community-dwelling older adults in primary care. Primary care nurses are well positioned to detect early deterioration and trigger proactive interventions; however, the scope, characteristics, and real-world readiness of predictive models applicable to primary care nursing remain unclear. This study aimed to identify, describe, and synthesize predictive models (2010-2025) for adverse health outcomes among community-dwelling adults in primary and community care that are applicable to nursing practice, summarizing model performance, external validation, implementation, and key methodological gaps. A scoping review was conducted from September to November 2025 following PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses Extension for Scoping Reviews) guidelines. PubMed/MEDLINE, Scopus, and Web of Science were searched using MeSH/Health Sciences Descriptors (DeCS) terms related to predictive modeling, machine learning/AI, adverse health outcomes, primary care/community care, and nursing. Peer-reviewed studies published in English or Spanish were eligible if they developed, validated, evaluated, or implemented predictive models for adverse health outcomes relevant to primary care or community settings and potentially applicable to nursing practice. Two reviewers independently screened titles/abstracts and full texts, resolving disagreements via a third reviewer. Data were extracted using a standardized form and synthesized narratively due to heterogeneity. Eight primary studies (reported in 9 articles, 2013-2025) across 6 countries (the Netherlands, the United Kingdom, Ireland, Denmark, Singapore, and Spain) were included. Identified approaches included structured nurse-administered or clinician-judgment tools (EASY-Care Two-Step Older Persons Screening [TOS] and RISC [Risk Instrument for Screening in the Community]), electronic health record-derived frailty indices (including the electronic Frailty Index [eFI]), primary care risk equations (QMortality/QFrailty), telemonitoring-based prediction models for heart failure and chronic obstructive pulmonary disease, and attention-based deep learning models developed using longitudinal primary care data. Reported discrimination varied across models and outcomes (area under the receiver operating characteristic curve/C-statistic, approximately 0.66-0.88). Independent external validation was documented for QMortality/QFrailty and the eFI, whereas most other models lacked comparable external validation or adequate calibration reporting. Integration into electronic clinical systems or telemonitoring pathways was described for selected tools, but formal evaluations of clinical impact within nursing workflows remained scarce. One additional systematic review contextualized implementation without being counted as a primary study. Findings highlight a complexity-implementation paradox: sophisticated models achieve higher statistical performance but face greater workflow integration barriers, whereas structured clinical instruments are feasible yet show modest performance and limited impact evaluation. Studies lacked equity assessments (eg, stratified performance by sex, ethnicity, or socioeconomic status), geographic and temporal validation, and controlled clinical impact evidence. Future progress is likely to depend less on algorithmic advances and more on rigorous external/temporal validation, calibration and drift monitoring, equity evaluation, and linking predictions to nurse-led protocols.",
+      "authors": "Gazquez-Garcia J, Sánchez-Bocanegra CL, Sevillano JL",
+      "journal": "JMIR nursing",
+      "pub_date": "Dec 2026",
+      "doi": "10.2196/93337",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43165711/",
+      "summary": "This scoping review examined predictive models (2010-2025) for detecting adverse health outcomes in community-dwelling older adults in primary care, relevant to nursing practice. Researchers found eight studies across six countries, with model performance ranging from 0.66-0.88 (AUC/C-statistic); most models lacked external validation, equity analysis, and clinical impact evaluation. This matters because it shows that improving nursing practice depends more on rigorous validation and linking predictions to nurse-led protocols than on building more complex algorithms.",
+      "flags": [],
+      "topic": "Clinical Decision Support",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "43158344",
+      "title": "Developing AI Competencies to Prepare Nurses for AI-augmented Practice: The SAFE CARE Framework.",
+      "abstract": "Generative artificial intelligence (AI) is transforming healthcare and nursing education with broad impacts on a variety of aspects in teaching, learning, and practice. A novel framework, SAFE CARE, [list stakeholders, state the AI prompt, outline the function, evaluate using critical thinking and judgment, reflect upon how AI augments (not replaces) human intelligence and capabilities, and ensure responsible and ethical use of AI] provides a method for operationalizing comprehensive and reflective critique of AI. Grounded in the data-information-knowledge-wisdom (DIKW) model and aligned with essential informatics and healthcare technology competencies, this novel approach focuses on key considerations to promote ethical and responsible use of AI. This framework encourages the deeper cognitive work of analyzing, synthesizing, and critically evaluating AI tools and output before proceeding to action. The benefits of this framework are not limited to students, as engagement in the steps outlined in SAFE CARE can also facilitate the development of relevant AI competencies for nurses and nurse educators. As educational and healthcare systems rapidly evolve during this transformational era of AI, SAFE CARE serves as a scalable, systems-level approach to aid nurse educators and students in developing critical capacities needed to lead confidently and competently in an AI-augmented future.",
+      "authors": "Anthamatten A, Aldrich KM",
+      "journal": "Computers, informatics, nursing : CIN",
+      "pub_date": "Dec 2026",
+      "doi": "10.1097/CIN.0000000000001512",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43158344/",
+      "summary": "This paper presents SAFE CARE, a framework to help nurses and nursing students critically evaluate generative AI tools in education and practice. Built on the DIKW model, it guides users through naming stakeholders, stating the AI prompt, evaluating outputs, and ensuring ethical use. The authors suggest it offers a scalable approach for building AI competencies among nurses and nurse educators.",
+      "flags": [
+        "population_unclear",
+        "setting_unclear"
+      ],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "43155893",
+      "title": "Application of a Retrieval-Augmented Generation and Large Language Model-Based Intelligent Question-Answering System in Health Education for Patients With Type 2 Diabetes: A Randomized Controlled Trial.",
+      "abstract": "To investigate the effectiveness of a localized intelligent question-answering system in health education for patients with Type 2 diabetes mellitus (T2DM), built using retrieval-augmented generation (RAG) and large language models (LLMs). This is a prospective, assessor-blinded, two-arm parallel randomized controlled trial. Participant questionnaires, finger-prick blood glucose measurements at admission and discharge, and records of diabetes-management-related incidents collected during hospitalization. A total of 123 participants were randomized to the intervention or control group, and 120 completed the discharge assessment. The intervention group received conventional health education that was supplemented by a RAG- and LLM-based intelligent Q&A system, while the control group only received conventional health education. Following the intervention, blood glucose levels, self-management behaviour, diabetes knowledge, diabetes-management-related incidents, and system use were assessed. Compared with conventional education alone, the intervention group showed lower discharge fasting and 2-h postprandial blood glucose, higher self-management scores, and higher diabetes-knowledge scores. All randomized intervention participants accessed the system. Comparisons of diabetes-management-related incidents were exploratory and did not provide robust evidence of an overall reduction in incidents. An intelligent question-and-answer system based on RAG and LLMs can be a useful adjunct to nurse-delivered inpatient diabetes education. The study addresses how artificial intelligence can support inpatient nursing education. The findings suggest short-term improvements in discharge glucose and patient education outcomes in hospitalized adults with Type 2 diabetes. The results are most relevant to nurses and patients in inpatient diabetes-care settings considering digitally augmented education. There was no patient or public involvement in the design, conduct, analysis, or reporting of this study. Chinese Clinical Trial Registry, ChiCTR2600126757.",
+      "authors": "Peng S, Cao D",
+      "journal": "Nursing open",
+      "pub_date": "Dec 2026",
+      "doi": "10.1002/nop2.71006",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43155893/",
+      "summary": "This randomized controlled trial tested a RAG- and LLM-based question-answering system added to standard health education for hospitalized adults with Type 2 diabetes. The intervention group had lower discharge blood glucose, higher self-management scores, and higher diabetes-knowledge scores than those receiving usual education alone, though effects on management-related incidents were unclear. This suggests AI-supported tools may help nurses strengthen inpatient diabetes education and patient outcomes.",
+      "flags": [],
+      "topic": "Patient-Facing AI",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "43149544",
+      "title": "Integrating a Trajectory Card With AI-Assisted Clinical Decision Support for Post-Stroke Dysphagia Care: A Single-Center Historical Controlled Study.",
+      "abstract": "To evaluate the association of an intelligent nursing model integrating a trajectory card with an artificial intelligence-assisted clinical decision support system (AI‑CDSS) with post‑stroke dysphagia (PSD). This single‑center historical controlled study enrolled 130 PSD patients, with 65 assigned to routine care and 65 to AI‑assisted trajectory card care. The primary outcome was the proportion achieving ≥ 2‑point improvement in the Functional Oral Intake Scale (FOIS) at day 28. Secondary outcomes included standardized swallowing assessment (SSA), aspiration pneumonia, nasogastric tube feeding duration, hospital stay, swallowing‑related quality of life (SWAL‑QOL), Barthel index, and nursing efficiency. Multivariable logistic regression and inverse probability of treatment weighting (IPTW) were used. At day 28, the AI group had a higher FOIS improvement rate (75.38% vs. 50.77%; RR = 1.48, 95% CI: 1.13-1.96, p = 0.006; absolute difference, 24.6 percentage points). SSA scores improved faster in the AI group (group × time p < 0.001). The AI group had fewer aspiration pneumonia (7.69% vs. 23.08%, p = 0.027), shorter tube feeding and hospital stay (both p < 0.01), and greater SWAL‑QOL improvement (p < 0.001 for interaction). After adjustment, AI care was associated with FOIS improvement (OR = 3.37, 95% CI: 1.53-7.44, p = 0.003), and IPTW confirmed this (OR = 3.05, 95% CI: 1.45-6.43, p = 0.003); a sensitivity model further adjusting for baseline feeding status and nutritional risk yielded consistent results (OR = 3.38, 95% CI: 1.53-7.48, p = 0.003). The model was associated with better oral intake recovery and swallowing function in PSD patients and might be associated with reduced swallowing‑related complications and nursing burden. Its feasibility was good, but long‑term benefits need prospective validation.",
+      "authors": "Liu L, Shang M, Zhang Y, Geng J, Wang R, Su B",
+      "journal": "Brain and behavior",
+      "pub_date": "Dec 2026",
+      "doi": "10.1002/brb3.71991",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43149544/",
+      "summary": "This single-center study compared routine care to an AI-assisted trajectory card model in 130 stroke patients with swallowing problems (dysphagia). The AI group showed greater improvement in oral intake and swallowing scores, fewer cases of aspiration pneumonia, shorter tube feeding and hospital stays, and better quality of life, with results holding after statistical adjustment. This suggests AI-assisted care tools may support nursing practice in stroke recovery, though the authors note long-term benefits still need prospective testing.",
+      "flags": [],
+      "topic": "Clinical Decision Support",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "43134106",
+      "title": "Establishing an Explainable Machine Learning Model for Identifying Moderate-To-Intense Cancer-Related Fatigue in Young and Middle-Aged Patients With Breast Cancer Receiving Chemotherapy.",
+      "abstract": "To develop and internally validate an interpretable model for identifying moderate-to-intense cancer-related fatigue among young and middle-aged patients with breast cancer receiving chemotherapy. A single-centre cross-sectional study. Data from 400 patients were analysed. Predictors were selected using least absolute shrinkage and selection operator regression and the Boruta algorithm. Seven models were compared using a training cohort and a held-out validation cohort. Logistic regression was selected for its performance and interpretability and a nomogram was constructed. Six predictors were retained: Eastern Cooperative Oncology Group performance status, haemoglobin, C-reactive protein, insomnia, psychological resilience and depressive symptoms. The logistic regression model demonstrated favourable discrimination in the 119-patient validation cohort, with discrimination close to that of extreme gradient boosting. The six-predictor nomogram provides an interpretable estimate of moderate-to-intense fatigue probability at the time of assessment. External validation is required before clinical implementation. The findings highlight functional, laboratory, sleep and psychosocial domains for comprehensive oncology nursing assessment. The nomogram may eventually complement, but should not replace, direct fatigue assessment or nursing judgement. This study addresses the challenge of recognizing clinically meaningful fatigue during chemotherapy. Its findings demonstrate the potential of combining routinely assessable indicators in an interpretable model. The results may inform future assessment research involving oncology nurses and patients with breast cancer. Reporting was guided by the TRIPOD+AI statement for clinical prediction models. Patients contributed questionnaire and clinical data as study participants but were not involved as research partners in the design, analysis, interpretation or manuscript preparation. Formal patient or public involvement was not incorporated into this investigator-led observational study.",
+      "authors": "Han J, Liang G, Gao C, Song W, Yin H",
+      "journal": "Nursing open",
+      "pub_date": "Dec 2026",
+      "doi": "10.1002/nop2.71080",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43134106/",
+      "summary": "This single-centre cross-sectional study used data from 400 young and middle-aged breast cancer patients on chemotherapy to build a model predicting moderate-to-intense cancer-related fatigue. Researchers identified six predictors—performance status, haemoglobin, C-reactive protein, insomnia, resilience, and depressive symptoms—and created an interpretable nomogram with performance close to a more complex model. The tool could support oncology nurses in assessing fatigue risk, though external validation is needed before clinical use.",
+      "flags": [],
+      "topic": "Clinical Decision Support",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "43131530",
+      "title": "Development and Internal Validation of a Multimodal Natural Language Processing Model for Inpatient Fall Risk Prediction Using Korean Nursing Notes and Medication Data: Retrospective Matched Case-Control Study.",
+      "abstract": "Inpatient falls are a major patient safety issue associated with prolonged hospitalization, higher medical costs, functional decline, and mortality. Although electronic health record (EHR) based fall-risk prediction has advanced, many prior models rely on structured variables or a single modality and do not fully use free-text documentation. Especially, multimodal models incorporating Korean nursing notes and medication prescriptions remain limited. This study aimed to develop and evaluate a multimodal natural language processing (NLP)-based model for predicting inpatient fall risk by integrating Korean nursing notes, structured clinical variables, and medication prescription data. We also sought to compare predictive performance across text, hybrid structured-text, and medication modalities and to evaluate whether stacking and entropy-based adaptive fusion improve performance and calibration relative to single-modality models. This single-center retrospective matched case-control study included 2803 hospitalized patients (503 fall cases and 2300 matched controls). Korean nursing notes and medication data recorded during a predefined preindex observation window, and admission structured clinical variables, were extracted from the EHR. Nursing notes were preprocessed with abbreviation normalization and stop-word removal, and text augmentation with oversampling was applied only to the training set. Korean clinical BERT (Bidirectional Encoder Representations from Transformers) family models were fine-tuned for the text branch, XGBoost (extreme gradient boosting) was used for structured variables and frequency-based text, and a logistic regression stacking model combined text and structured predictions to build Meta(BERT+XGB) (logistic regression stacking meta-model combining the BERT ensemble and XGBoost outputs). For the medication modality, a time-aware TF-IDF (term frequency-inverse document frequency)-based classifier constructed the medication model (MED). Final predictions were generated by entropy-based adaptive fusion of Meta and medication outputs. Performance was evaluated on a patient-level test set using the area under the receiver operating characteristic curve (AUC) and calibration measures. The final analytic sample consisted of 2803 patients. The validation and test sets each included 180 patients (90 fall cases and 90 controls) without augmentation. After text augmentation and oversampling, the training set was balanced to 2120 fall and 2120 control samples. On the test set, the BERT ensemble and the proposed XGBoost model achieved AUCs of 0.816 and 0.823, respectively. Performance improved with stacking, yielding an AUC of 0.849. Although the medication-based MED model showed a lower AUC of 0.659, the final multimodal model integrating Meta and MED yielded the highest AUC point estimate (0.860, 95% CI 0.800-0.914) in the internal test set. The final model showed acceptable calibration, with improved agreement between predicted probabilities and observed fall risk in higher-risk strata. A multimodal framework integrating Korean nursing notes, structured clinical variables, and medication data was internally validated and yielded higher AUC point estimates than single-modality models. These findings show potential, while requiring more validation.",
+      "authors": "Gill S, Kim YS, Kim S, Park JO",
+      "journal": "JMIR medical informatics",
+      "pub_date": "Dec 2026",
+      "doi": "10.2196/96365",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43131530/",
+      "summary": "Researchers built a multimodal model to predict inpatient fall risk using Korean nursing notes, structured clinical data, and medication records from 2803 hospitalized patients at a single center. Combining text, structured variables, and medication data through stacking and adaptive fusion improved prediction (AUC 0.860) compared to single-modality models, with acceptable calibration. This suggests multimodal approaches may strengthen fall-risk prediction, though the authors note more validation is needed.",
+      "flags": [],
+      "topic": "NLP & Generative AI",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "43131512",
+      "title": "Association Between Clinical Decision Support System Utilization and Evidence-Based Nursing Practice Among Nurses: Cross-Sectional Multicenter Survey Study.",
+      "abstract": "Evidence-based nursing (EBN) is considered the gold standard in nursing care; however, the application of evidence-based guidelines remains inconsistent, despite demonstrated benefits to quality and patient safety. Barriers include limited methodological skills, time constraints, restricted access to evidence, and insufficient organizational support. Clinical decision support systems (CDSSs) are widely discussed for their potential to foster the full spectrum of EBN practice, but evidence in nursing remains heterogeneous and often focuses on isolated process indicators rather than on EBN as a comprehensive construct. This study aims to investigate whether the degree of CDSS utilization is positively associated with putting EBN into practice and to identify additional factors that facilitate the pathway from CDSS utilization to care consistent with EBN. To this end, a survey was distributed to nurses in 3 hospitals in Germany and Switzerland that had implemented the same commercial nursing CDSS. The survey captured items related to dimensions of EBN, the unified theory of acceptance and use of technology, cognitive and academic competencies, and sociodemographic covariates. To test the hypotheses regarding the relationship between the CDSS, EBN practice, and facilitating factors, a structural equation model was estimated (n=258 participants). The structural equation model revealed that the degree of using a CDSS was a key predictor of EBN practice, with a significant positive effect (β=0.543; P<.001). Conversely, the technology acceptance factors were key drivers of CDSS utilization (β=0.679; P<.001). Among the competencies of nursing staff, only methodological and scientific competencies exerted a significant positive influence on EBN (β=0.444; P=.007), as did the age of the CDSS users (β=0.365; P=.04). Overall, the model explained a high proportion of the variance in EBN (R²=.801). The findings show that digital decision support in nursing can not only improve process adherence but also strengthen the entire spectrum of EBN practice, comprising the interactions between science and practice (knowledge), attitude and practice (trust), and science and daily work (daily practice). The findings also provide insights into what should be considered when planning to increase the acceptability of a CDSS as a vehicle to foster EBN practice. Based on the facilitating factors identified, educational measures can be tailored to build an EBN-friendly environment.",
+      "authors": "Kücking F, Hübner UH",
+      "journal": "JMIR medical informatics",
+      "pub_date": "Dec 2026",
+      "doi": "10.2196/92237",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43131512/",
+      "summary": "This cross-sectional survey of 258 nurses across three hospitals in Germany and Switzerland examined whether using a clinical decision support system (CDSS) relates to evidence-based nursing (EBN) practice. Higher CDSS use strongly predicted EBN practice, with technology acceptance, methodological/scientific competencies, and user age also playing roles, explaining 80% of variance in EBN. This suggests CDSS tools may support broader EBN adoption, informing how organizations design training and technology to encourage evidence-based care.",
+      "flags": [],
+      "topic": "Clinical Decision Support",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "43119512",
+      "title": "Construction of evaluation framework for artificial intelligence literacy of undergraduate nursing students: A Delphi study.",
+      "abstract": "To construct a scientifically robust evaluation framework for artificial intelligence (AI) literacy among undergraduate nursing students, to support capability assessment and educational improvement. A mixed-methods design was employed, combining qualitative interviews and quantitative Delphi expert consultation. An initial item pool was developed from a literature review and interviews with 25 nursing students. The literature search was conducted up to March 18, 2026. Fifteen experts in nursing education, clinical nursing, informatics, and AI applications were purposively selected for two Delphi rounds. The Delphi process demonstrated high expert engagement (response rates: 100% round 1, 93% round 2). The two rounds of expert authority coefficients were 0.86 and 0.89 respectively. The final determined framework consists of 4 first-level items and 39 s-level items. The developed framework provides preliminary content validity and consensus evidence, offering a theoretical competency model and an educational evaluation framework for nursing education. Further development and psychometric validation as a self-report instrument in independent student samples are warranted. This evaluation framework extends the cultivation of AI literacy from general education to the context of the nursing profession, providing a quantifiable evaluation framework for nursing educators to carry out intelligent teaching reforms. It helps accurately identify the shortcomings in cultivation, promotes the systematic improvement of AI capabilities of undergraduate nursing students, and ultimately serves the cultivation of high-quality nursing talents in the digital intelligence era.",
+      "authors": "Shi M, Hu X, Zhu X",
+      "journal": "Applied nursing research : ANR",
+      "pub_date": "Dec 2026",
+      "doi": "10.1016/j.apnr.2026.152189",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43119512/",
+      "summary": "Researchers built an AI literacy evaluation framework for undergraduate nursing students using literature review, student interviews, and two rounds of expert Delphi consultation. The final framework has 4 main categories and 39 sub-items, with high expert agreement across both rounds. This offers nursing educators a structured way to assess AI literacy gaps, though further testing in student samples is still needed.",
+      "flags": [
+        "population_unclear",
+        "setting_unclear"
+      ],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "43119491",
+      "title": "Development and validation of a comprehensive attitude toward artificial intelligence in nursing scale: Addressing gaps in existing instruments.",
+      "abstract": "This study aimed to develop and psychometrically evaluate the Comprehensive Attitude Toward Artificial intelligence in Nursing (CAAN) scale, covering cognitive, emotional, ethical, professional, institutional, cultural, and educational dimensions. Artificial intelligence application in healthcare requires nuanced understanding of nurses' attitudes, inadequately measured by existing tools. This methodological study analyzed data from 670 registered nurses. Construct validity was assessed using exploratory factor analysis and confirmatory factor analysis and reliability using Cronbach's alpha, McDonald's omega (ω), and test-retest intraclass correlation coefficient. Discriminant validity was assessed using Fornell-Larcker criteria and heterotrait-monotrait (HTMT) ratios, common method bias using Harman's single-factor test, and cross-cultural measurement invariance via multigroup confirmatory factor analysis. Results supported a robust seven-factor structure, explaining a point estimate of 73.9% of total variance. Model fit indices were good-to-excellent: χ2/df = 2.45; Comparative Fit Index = 0.94; Tucker-Lewis Index = 0.93; root mean square error of approximation = 0.055 (90% confidence interval [0.049, 0.061]); standardized root mean square residual = 0.048). The scale demonstrated excellent internal consistency (Cronbach's alpha = 0.94; total McDonald's omega = 0.95; subscale omegas = 0.84-0.93), high temporal stability (intraclass correlation coefficient = 0.86), and strong convergent and discriminant validity (all HTMT ratios <0.85). Harman's test confirmed negligible common method bias (first factor = 24.1%), and scalar measurement invariance was supported across the evaluated nationality subgroups within the uniform institutional setting. CAAN scale demonstrates preliminary validity and reliability as a multidimensional instrument for multinational nursing settings. It can guide researchers, educators, and administrators in interventions, curriculum development, and policy planning for effective artificial intelligence integration into nursing practice.",
+      "authors": "Althobaiti FM, Almalki MS, Alilyyani B, Taala WD",
+      "journal": "Applied nursing research : ANR",
+      "pub_date": "Dec 2026",
+      "doi": "10.1016/j.apnr.2026.152163",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43119491/",
+      "summary": "Researchers developed and tested the CAAN scale, a new tool measuring nurses' attitudes toward artificial intelligence across seven areas, using data from 670 registered nurses. The scale showed strong validity, reliability, and consistency across nationality subgroups within one institutional setting. This tool may help researchers, educators, and administrators plan AI-related training, curricula, and policies in nursing.",
+      "flags": [
+        "setting_unclear"
+      ],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "43119486",
+      "title": "Perceptions and expectations of nurses toward artificial intelligence technology in nursing care: A cross-sectional study in Palestine.",
+      "abstract": "To describe nurses' self-reported perceptions and expectations regarding artificial intelligence (AI) in nursing care and to explore whether the five measured domains differed by selected demographic characteristics. Descriptive-analytical cross-sectional study. A convenience sample of 204 clinically active nurses at one Palestinian tertiary hospital completed a 34-item questionnaire assessing five self-reported domains: knowledge/awareness, perceived advantages, economic expectations, performance expectancy, and perceived barriers. Local expert review, pilot comprehensibility testing, content-validity indices, ordinal reliability estimates, and an exploratory polychoric factor analysis were used to characterize measurement quality. Non-parametric comparisons were multiplicity-adjusted, and five exploratory demographic-adjusted linear models were fitted with heteroskedasticity-consistent robust standard errors. Participants reported moderate knowledge/awareness and high descriptive scores for perceived advantages, economic expectations, performance expectancy, and perceived barriers. After Holm correction, perceived advantages differed by gender and age, while performance expectancy differed by marital status. These findings describe perceptions and expectations rather than objective AI competence, readiness, use, or implementation outcomes. Nurses at the participating hospital reported generally favorable expectations about potential AI benefits, alongside moderate self-reported knowledge/awareness and substantial perceived barriers, especially perceived training inadequacy and data privacy/security concerns. Because the study was cross-sectional, single-centre, convenience-sampled, and based on self-report, the findings should not be interpreted as evidence of AI competence, readiness, effectiveness, or implementation outcomes. The findings support consideration of context-sensitive AI education, governance, privacy safeguards, and preservation of professional judgement. These are implications arising from nurses' reported perceptions and should be evaluated prospectively before implementation effects are inferred.",
+      "authors": "Marawaa A, Kassabry M, Khalid H, Abbad Y, Bsharat R, Abualoun A et al.",
+      "journal": "Applied nursing research : ANR",
+      "pub_date": "Dec 2026",
+      "doi": "10.1016/j.apnr.2026.152158",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43119486/",
+      "summary": "This cross-sectional survey asked 204 nurses at one Palestinian tertiary hospital about their perceptions of AI in nursing care. Nurses reported moderate knowledge of AI but high expectations for its benefits, alongside notable concerns about training gaps and data privacy. Because the study relies on self-report from a single convenience sample, findings describe perceptions only, not actual AI readiness or outcomes, and should guide future research on education and governance.",
+      "flags": [],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "43118180",
+      "title": "Shadow Artificial Intelligence in Critical Care Nursing: The Unknown Consultant at the Bedside.",
+      "abstract": "Artificial intelligence (AI) is increasingly accessible to nurses through publicly available general-purpose chatbots. When these tools are used for clinical work outside institutional approval, governance, or security review, the practice is often referred to as using shadow AI. In critical care environments, where decisions are time sensitive and high risk, ungoverned AI use introduces patient safety issues that are not always visible to clinicians. To distinguish governed clinical AI from shadow AI use, describe common failure modes of chatbots that create risk in critical care nursing practice, and propose a practical unit-based approach to transition from shadow AI use to safer governed alternatives. The article reviews how chat-based AI tools generate responses and explains why these systems may produce biased, fabricated, distorted, or overly agreeable outputs that can mislead clinical reasoning. Key failure modes, including bias, hallucination, confabulation, and sycophancy, are illustrated using realistic critical care nursing scenarios. Drawing on parallels with shadow information technology and clinical work-arounds, the article frames shadow AI use as a systems issue rather than as individual misconduct. Shadow AI use represents an emerging patient safety vulnerability in critical care nursing. Addressing this risk requires organizational transparency, nurse education, psychological safety, and access to vetted AI tools that support, rather than replace, clinical judgment. Proactive governance can transform shadow AI use from a hidden risk into an opportunity for learning and system improvement.",
+      "authors": "Harrington L, Barclay N",
+      "journal": "Critical care nurse",
+      "pub_date": "Dec 2026",
+      "doi": "10.4037/ccn2026596",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43118180/",
+      "summary": "This article examines unauthorized use of general-purpose AI chatbots, called shadow AI, by nurses in critical care settings. It explains how chatbots can produce biased, fabricated, distorted, or overly agreeable responses, and frames shadow AI use as a systems issue rather than individual misconduct. The authors propose a unit-based approach using transparency, education, and vetted tools to shift from hidden risk toward safer, governed AI use.",
+      "flags": [
+        "population_unclear"
+      ],
+      "topic": "AI Ethics & Governance",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "43066553",
+      "title": "The effect of artificial intelligence anxiety on career stress among nursing students: Examining the mediating role of employment hope in AI-driven workforce transformation.",
+      "abstract": "BackgroundArtificial intelligence is affecting healthcare systems and, consequently, nursing, creating significant changes. This transformation may generate uncertainty regarding future career and employment opportunities and increase psychological pressure among nursing students.ObjectiveThe purpose of this research is to examine the relationship between artificial intelligence anxiety, career stress, and employment hope among nursing students, and to develop and test a model to assess the compatibility and impact of these factors.MethodsGrounded in Career Construction Theory, this study implemented a cross-sectional design to assess the proposed model, drawing on the literature on technology anxiety and career uncertainty. Data were gathered through a Personal Information Form, the Artificial Intelligence Anxiety Scale, the Career Stress Scale, and the Employment Hope Scale. Following ethics approval, data were collected between September 25 and October 25, 2024 through face-to-face interviews with 380 students and analyzed using PROCESS macro Model 4 with 5000 bootstrap samples to test the mediation effect.ResultsA positive association was found between levels of nursing students' artificial intelligence anxiety and their career stress, while a negative correlation was found between employment hope and both artificial intelligence anxiety and career stress. The study determined that artificial intelligence anxiety had a significant effect on career stress. Both the direct and indirect effects of artificial intelligence anxiety on career stress were found to be significant. Furthermore, employment hope was identified as a partial mediator in this relationship when incorporated into the model.ConclusionsThe research model showed that increased artificial intelligence anxiety and career stress among nursing students had a negative effect on employment hope. Additionally, employment hope significantly mediated the relationship between artificial intelligence anxiety and career stress.",
+      "authors": "Özel H, Tiryaki Şen H, Dişsiz M, Şendir M",
+      "journal": "Work (Reading, Mass.)",
+      "pub_date": "Dec 2026",
+      "doi": "10.1177/10519815261491976",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43066553/",
+      "summary": "This cross-sectional study surveyed 380 nursing students to examine how AI anxiety, career stress, and employment hope relate to each other. Higher AI anxiety was linked to greater career stress and lower employment hope, and employment hope partially explained the connection between AI anxiety and career stress. This suggests nursing education programs may need to address AI-related anxiety to support students' career outlook.",
+      "flags": [
+        "setting_unclear"
+      ],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "43033004",
+      "title": "The Role of Digital Literacy in the Statistical Mediation of the Association Between Perceived Digital Leadership and Nurses' Anxiety Toward Artificial Intelligence: A Cross-Sectional Study From Türkiye.",
+      "abstract": "To examine whether digital literacy mediates the association between nurses' perceived digital leadership and artificial intelligence anxiety. Artificial intelligence is transforming healthcare, requiring nurses to strengthen digital competencies and adapt to changing clinical practice. However, the mechanisms linking perceived digital leadership with lower artificial intelligence anxiety remain unclear. A cross-sectional descriptive-correlational study examined the associations between perceived digital leadership, digital literacy, and artificial intelligence anxiety among nurses. The study included 372 nurses from public, private, and university-affiliated healthcare institutions in Kayseri, Türkiye. Participants were selected using stratified random sampling. Data were collected between December 2024 and August 2025 through face-to-face and online questionnaires. The Digital Leadership Scale, Digital Literacy Scale, and Artificial Intelligence Anxiety Scale were administered. Observed-variable path analysis with 5000-resample bias-corrected bootstrapping tested the mediation model. Reporting followed the STROBE guideline. Perceived digital leadership was associated with higher digital literacy and lower artificial intelligence anxiety. Digital literacy was also associated with lower artificial intelligence anxiety and partially mediated the relationship between perceived digital leadership and artificial intelligence anxiety. The indirect effect was modest. Digital literacy appears to be an important, although modest, mechanism linking perceived digital leadership with lower artificial intelligence anxiety. Findings should be interpreted as statistical associations because of the cross-sectional design. Digital leadership and digital literacy initiatives may improve nurses' readiness to use artificial intelligence in clinical practice. Health policies should support digital leadership, digital competency frameworks, and ethics-informed artificial intelligence education to promote safe implementation in nursing practice.",
+      "authors": "Üstün Ö, Erbir M, Evgin D",
+      "journal": "International nursing review",
+      "pub_date": "Dec 2026",
+      "doi": "10.1111/inr.70260",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43033004/",
+      "summary": "This cross-sectional study surveyed 372 nurses from public, private, and university hospitals in Kayseri, Türkiye, to see if digital literacy explains the link between perceived digital leadership and AI anxiety. Higher perceived digital leadership was tied to greater digital literacy and lower AI anxiety, with digital literacy partially mediating this link, though the indirect effect was modest. This suggests building digital leadership and literacy together may support nurses' readiness for AI, but the design only shows associations, not cause and effect.",
+      "flags": [],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "42971026",
+      "title": "Mapping the evidence on implementation of clinical decision support systems in nurses' reverse triage decisions during disaster surges: A scoping review with a proposed conceptual framework.",
+      "abstract": "Emergency and critical care nurses are increasingly required to make complex, time-sensitive decisions across intensive care unit (ICU), emergency department, prehospital, and telephone triage settings, and clinical decision support systems (CDSSs) have been proposed as a technological strategy to support this process. However, the extent to which CDSSs influence nurses' decision-making time, accuracy, and confidence remains uncertain-particularly for reverse triage during disaster surges, an area of growing importance for emergency nursing preparedness worldwide. No previous review has synthesised evidence at the intersection of CDSS technology and reverse triage. This scoping review aimed to map existing evidence on the implementation of CDSSs in nurses' decision-making across ICU and triage settings, and to identify evidence gaps concerning reverse triage during disaster surges, in order to propose a novel conceptual framework-the CDSS-RT (Clinical Decision Support System for Reverse Triage) framework. A scoping review following JBI methodology and PRISMA-ScR was conducted and prospectively registered on the Open Science Framework (OSF registration: DOI 10.17605/OSF.IO/VKRHU). Systematic searches across MEDLINE, Scopus, CINAHL, Embase, and the Cochrane Library identified English-language studies published up to January 2026. Two reviewers independently screened records and extracted data. An evidence gap map was constructed to visualise literature distribution and gaps. From 4218 records, 22 studies met inclusion criteria, published between 2009 and 2026 across 13 countries. CDSSs were predominantly knowledge-based, with growing use of machine learning and artificial intelligence. CDSSs improved triage accuracy by 7-23 percentage points, reduced cognitive workload, and enhanced confidence, although alert fatigue, increased response time, and limited system integration were common barriers. The evidence gap map revealed a critical absence of studies addressing CDSSs in reverse triage during disaster surges. The CDSS-RT framework, grounded in the CDS Five Rights, CFIR, and Dual-Process Theory, integrates six components: (1) knowledge base; (2) hybrid reasoning engine; (3) user cognitive factors; (4) implementation readiness; (5) context-sensitive design; and (6) multi-level outcome metrics. Conclusion and implications: CDSSs show considerable promise for nursing decision-making in ICU and triage settings relevant to emergency nursing practice internationally. The proposed CDSS-RT framework provides a structured foundation for future CDSS-assisted reverse triage research and system design.",
+      "authors": "Salasa S, Dharmansyah D, Putri ST, Sumartini S, Fathudin Y",
+      "journal": "International emergency nursing",
+      "pub_date": "Dec 2026",
+      "doi": "10.1016/j.ienj.2026.101923",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42971026/",
+      "summary": "This scoping review examined 22 studies on clinical decision support systems (CDSSs) used by nurses in ICU, emergency, prehospital, and triage settings. CDSSs improved triage accuracy by 7-23 percentage points and boosted confidence, but faced barriers like alert fatigue and poor system integration. The review found no studies on CDSSs for reverse triage during disaster surges, leading the authors to propose the CDSS-RT framework to guide future research in this gap area.",
+      "flags": [],
+      "topic": "Clinical Decision Support",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "42929064",
+      "title": "A Rapid Systematic Review of AI-Generated and Human-Generated Real-Time Feedback in Nursing Education.",
+      "abstract": "To explore the effects of AI-generated and human-generated real-time feedback on learning outcomes and experiences among undergraduate nursing students. Timely, high-quality feedback is crucial in nursing education to support clinical reasoning, skill development, and student engagement. While human-generated feedback remains central to pedagogy, emerging AI offers real-time feedback that complements traditional approaches. Understanding how both interventions influence student learning is critical to informing future curriculum and clinical practice. We conducted a rapid systematic review of quantitative, qualitative, and mixed-methods studies across major databases from 2018 to 2025. Eligible studies involved undergraduate nursing students receiving real-time feedback generated from AI or humans. The Sample, Phenomenon of Interest, Design, Evaluation, and Research Type framework guided inclusion, and the Mixed Methods Appraisal Tool assessed methodological quality. Nine studies were included. AI-generated tools supported timely, consistent, and individualised learning, contributing to student engagement, confidence, and skill development. Educator-mediated feedback, including technology-assisted and conventional human feedback approaches, supported student satisfaction, reflection, and emotional support. One study directly comparing AI-generated and human-generated feedback found that AI-generated feedback offered greater consistency and objectivity, whereas human-generated feedback provided contextual sensitivity and interpersonal connection; however, this comparison should not be generalised across the wider evidence base. AI offers opportunities to address scalability and access challenges in feedback delivery but does not fully replicate the relational aspects of educator feedback. AI-generated and human-generated feedback demonstrate distinct yet complementary strengths. A hybrid feedback model is proposed as a plausible approach that may optimise educational outcomes in nursing; however, the included studies have not directly evaluated it, and future empirical testing is needed before it can be recommended as the most effective approach. Combining AI-generated and human-generated feedback demonstrates complementary strengths, and integrating them may optimise learning outcomes. Investment in digital education and faculty development is needed to support scalable feedback strategies globally. This systematic review adhered to relevant EQUATOR guidelines and followed the PRISMA guidelines (see Appendix 3).",
+      "authors": "Rajasekaran R, Attawet J, Bhandari P, Thomas M, Qiu Y",
+      "journal": "International nursing review",
+      "pub_date": "Dec 2026",
+      "doi": "10.1111/inr.70252",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42929064/",
+      "summary": "This rapid systematic review examined nine studies on AI-generated and human-generated real-time feedback for undergraduate nursing students. AI feedback supported timely, consistent, individualized learning, while human feedback added contextual sensitivity and emotional support; only one study directly compared the two. The authors suggest a hybrid model may help, but note this has not been tested and needs further research before adoption.",
+      "flags": [],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "42607370",
+      "title": "The effect of digital-based educational methods on learning outcomes ın nursing students: An integrative review proposing a conceptual framework.",
+      "abstract": "In response to the increasingly demanding needs of healthcare today, the integration of digital technologies into nursing education has accelerated. Digital approaches such as simulation, virtual learning environments, and AI-supported applications have become widely used to improve clinical competence. However, the mechanisms by which they affect learning and their effectiveness in cognitive, psychosocial, and psychomotor domains have not been sufficiently conceptualized. To integrate the effects of digital-based educational methods on nursing students' learning experiences and to develop a conceptual framework. An integrative review. This review was conducted in accordance with the Whittemore and Knafl framework. A total of 54 studies published between January 2021 and January 2026, using qualitative, quantitative, and mixed methods, were included in the study. The methodological quality of the study was evaluated using the Mixed Methods Assessment Tool. Data were synthesized through inductive content analysis. Digital-based intervention results significantly improved psychomotor skill performance, clinical decision-making ability, self-learning, motivation, and professional identity. The findings explain a shift from passive to active learning in the learning process, i.e., digital autonomy. A \"Holistic Transformation Model of Digital Clinical Learning\" encompassing safe learning spaces, digital autonomy, psychosocial transformation, and hybrid learning ecosystems has been developed. Digital-based training methods represent a transformative pedagogical change in nursing education. Promoting digital autonomy and hybrid learning ecosystems is essential for achieving sustainable clinical competence in contemporary healthcare settings.",
+      "authors": "Ertem GS, Ergün S, Kaynak S, Bayram HÇ",
+      "journal": "Nurse education today",
+      "pub_date": "Dec 2026",
+      "doi": "10.1016/j.nedt.2026.107312",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42607370/",
+      "summary": "This integrative review examined 54 studies (2021–2026) on digital tools like simulation, virtual learning, and AI in nursing education. The authors found improvements in psychomotor skills, clinical decision-making, motivation, and professional identity, leading to a new framework called the Holistic Transformation Model of Digital Clinical Learning. This model highlights digital autonomy and hybrid learning as key elements for building clinical competence in nursing education.",
+      "flags": [
+        "population_unclear"
+      ],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "42594486",
+      "title": "What are we sharing? Faculty use of generative AI and the questions we have not yet asked in nursing education.",
+      "abstract": "Generative AI has entered nursing education rapidly and pervasively. While considerable scholarly attention has been directed toward student use of these tools, including concerns about academic integrity, citation fabrication, and the design of AI-resistant assessments. Far less attention has been paid to faculty practice. Yet many of us now routinely use generative AI in the work of teaching itself: generating grading rubrics, simplifying assignment instructions, aligning course materials to program outcomes, drafting feedback on student work, and refining policy language. This practice has spread without institutional guidance, without faculty disclosure norms, and with little professional conversation about what it means. This paper invites that conversation. It begins from the author's own practice and observations among colleagues, then examines three sets of questions raised by faculty AI use that have not yet been adequately engaged in the nursing literature. First, what is actually transferred when faculty paste assignments, rubrics, scenarios, and student work into commercial AI systems, and how do those transfers align, or fail to align, with the data practices of the platforms involved? Second, on whose behalf do faculty make these disclosure decisions, given that course materials embed the contributions of colleagues, clinical partners, prior developers, and students? Third, what does it mean for the development of nursing pedagogy when work once central to the formation of educators, including assessment design, feedback, and curricular alignment, is increasingly mediated through commercial generative tools? The paper does not argue that faculty should stop using generative AI. It argues that we should subject our own practice to the same reflection we have begun to ask of our students, and it offers a starting framework for that collective examination.",
+      "authors": "Iheduru-Anderson K",
+      "journal": "Nurse education today",
+      "pub_date": "Dec 2026",
+      "doi": "10.1016/j.nedt.2026.107326",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42594486/",
+      "summary": "This discussion paper examines nursing faculty's use of generative AI for tasks like grading rubrics, feedback, and curriculum alignment, noting this practice has spread without institutional guidance or disclosure norms. The author raises unanswered questions about data sharing with commercial platforms, whose information faculty disclose when pasting course materials, and what reliance on these tools means for pedagogy development. This matters because it calls on nursing educators to reflect on their own AI practices with the same scrutiny applied to student use.",
+      "flags": [
+        "population_unclear",
+        "setting_unclear"
+      ],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "42586890",
+      "title": "Development of an integrated AI-VR simulation system for preoperative nursing competency: A pilot study.",
+      "abstract": "AI-driven virtual standardized patients (VSPs) integrated within virtual reality (VR) environments offer structured opportunities for safe communication practice in nursing education; however, empirical evidence regarding their preliminary feasibility and educational effects remains limited, particularly in domain-specific clinical contexts such as preoperative nursing care. This mixed-methods pilot study pursued two objectives: (1) to develop a VR simulation integrating an AI-driven VSP (AI-VSP) for preoperative nursing communication, and (2) to pilot-test its preliminary feasibility and exploratory pre-post effects. Ten third-year nursing students completed a single 50-minute preoperative care simulation using the VIRTI platform (Meta Quest 3). Quantitative data on satisfaction, self-confidence, simulation design perceptions, and immersion were collected using four validated instruments and analysed using paired-samples t-tests with effect sizes and 95% confidence intervals. Qualitative data were collected via semi-structured interviews and analysed using inductive thematic analysis. All four outcome variables showed statistically significant pre-post differences (all p ≤ .004), with large effect sizes (Cohen's d = 1.10-1.75). Qualitative themes indicated realistic conversational learning experiences and perceived clinical relevance, while identifying technical limitations in nonverbal feedback and scenario-level construct alignment as areas for refinement. These preliminary findings suggest that AI-VSP-based VR simulation may offer a feasible and structured pre-clinical learning environment for preoperative nursing communication competency development. Future work should prioritise multimodal feedback enhancement and controlled comparative designs to evaluate educational effectiveness more rigorously.",
+      "authors": "Lee J, Kim B",
+      "journal": "Applied nursing research : ANR",
+      "pub_date": "Dec 2026",
+      "doi": "10.1016/j.apnr.2026.152133",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42586890/",
+      "summary": "This pilot study tested a VR simulation with an AI-driven virtual standardized patient to help ten third-year nursing students practice preoperative communication. Students showed significant improvements in satisfaction, self-confidence, simulation design perceptions, and immersion, and interviews highlighted realistic conversations but also technical limits in nonverbal feedback. The findings suggest this approach may offer a feasible pre-clinical training tool, though larger controlled studies are needed to confirm its educational value.",
+      "flags": [
+        "population_unclear"
+      ],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "42580160",
+      "title": "Artificial intelligence and digital health competencies in undergraduate nursing education: A scoping review.",
+      "abstract": "The rapid digital transformation of healthcare is reshaping the capabilities required of the nursing workforce. Technologies such as artificial intelligence (AI), clinical decision-support systems, and digital health technologies are increasingly embedded within healthcare delivery. Consequently, professional and policy frameworks increasingly emphasise the need for nurses to develop AI and digital health competencies. However, the extent to which these capabilities are integrated within undergraduate nursing education remains unclear. To map and synthesise the evidence on how artificial intelligence and digital health competencies are integrated within undergraduate nursing education to prepare graduates for practice in increasingly digital healthcare environments. A scoping review guided by the Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews (PRISMA-ScR) was conducted across six databases. Studies examining the integration of AI or digital health competencies within undergraduate nursing education were included. Data were charted and synthesised using thematic analysis. Seventeen studies met the inclusion criteria. Integration of AI and digital health within undergraduate nursing education remains fragmented and largely exploratory, most commonly occurring through isolated courses, pilot initiatives, or educator-led activities rather than coordinated, program-wide curriculum design. Educational approaches emphasise scaffolded learning through case-based learning, simulation, and reflective activities to support the development of AI and digital health competencies. These competencies are predominantly conceptualised as professional, ethical, and evaluative capabilities, emphasising critical thinking, accountability, and patient-centred care rather than technical mastery. While students and educators generally report positive attitudes towards AI technologies, variation in readiness, confidence, and digital literacy persists. Systemic barriers, including limited faculty preparedness, curriculum constraints, governance ambiguity, and resource disparities, continue to limit the sustainable integration of AI and digital health competencies within nursing curricula. These findings highlight the need for longitudinal, program-wide integration of AI and digital health competencies, explicit alignment with recognised competency frameworks, and investment in educator capability to prepare graduates for safe and effective practice in increasingly AI-enabled healthcare environments.",
+      "authors": "Stratton-Maher D, Shaik T, Li Y, Lindsay J",
+      "journal": "Nurse education today",
+      "pub_date": "Dec 2026",
+      "doi": "10.1016/j.nedt.2026.107318",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42580160/",
+      "summary": "This scoping review looked at 17 studies on how AI and digital health skills are taught in undergraduate nursing programs. It found that integration is fragmented, often limited to isolated courses or pilot projects, with a focus on ethical and critical-thinking skills rather than technical training. Faculty preparedness and curriculum gaps remain barriers. This highlights a need for structured, program-wide teaching to prepare nurses for digital healthcare settings.",
+      "flags": [
+        "population_unclear"
+      ],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "42580159",
+      "title": "Digital professionalism and professional identity formation in undergraduate nursing students: A scoping review.",
+      "abstract": "Digital professionalism has become increasingly relevant to nursing education as students engage with social media, generative artificial intelligence, and online platforms. However, the relationship between digital professionalism and professional identity formation among undergraduate nursing students remains conceptually fragmented and has not been comprehensively mapped. To map and synthesize the existing evidence on the relationship between digital professionalism and professional identity formation among undergraduate nursing students within nursing education settings. A scoping review guided by the Joanna Briggs Institute (JBI) methodology, reported according to the PRISMA-ScR guidelines. MEDLINE (PubMed), CINAHL (EBSCO), EMBASE, Scopus, Web of Science, Google Scholar, and ProQuest Dissertations and Theses Global were searched for studies published between January 2016 and March 2026. Two reviewers independently screened and extracted data using the Population, Concept, Context framework. Findings were synthesized using thematic analysis. Eighteen studies were included. Two themes were identified. Challenges included foundational structural gaps, blurred personal-professional boundaries, and intensifying issues related to Generation Z learners, influencer culture, and generative artificial intelligence. Opportunities demonstrated that guided digital engagement through social media initiatives, targeted digital pedagogy, virtual simulation, and critically informed influencer interactions can foster professional socialization, advocacy, belonging, and accountability. Digital professionalism poses both challenges and opportunities for the professional identity formation of undergraduate nursing students. Without structured guidance and governance, digital engagement can fragment identity development. However, when embedded in intentional pedagogical frameworks and adaptive institutional policies, digital environments become active sites for professional socialization and identity growth. Nursing education must treat digital professionalism as a core, evolving competency integrated throughout the curriculum.",
+      "authors": "Chan MKM, Law YSB, Lee JJJ, Liu YWJ, Chan EA, Montayre J et al.",
+      "journal": "Nurse education today",
+      "pub_date": "Dec 2026",
+      "doi": "10.1016/j.nedt.2026.107320",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42580159/",
+      "summary": "This scoping review examined 18 studies on how digital professionalism relates to professional identity formation in undergraduate nursing students. Researchers found both challenges, like blurred personal-professional boundaries and issues tied to social media and AI, and opportunities, where guided digital activities support professional growth and belonging. The findings suggest nursing curricula should treat digital professionalism as an ongoing, essential skill.",
+      "flags": [],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "42568338",
+      "title": "ChatGPT and Large Language Models in Contemporary Nursing.",
+      "abstract": "This narrative review synthesizes published evidence on the applications, benefits, limitations and governance considerations of ChatGPT and large language models (LLMs) in nursing, across three domains: education, clinical practice and workflow management. The article was conducted as a narrative review. A structured literature search was conducted in Medline (via PubMed), Scopus and arXiv, covering publications from January 2019 to March 2026. Peer-reviewed original studies, systematic reviews, scoping reviews, narrative reviews and expert commentaries addressing LLM applications in nursing education, clinical practice or workflow were eligible for inclusion. Studies limited exclusively to non-nursing medical specialties without transferable nursing implications were excluded. Findings were narratively synthesized across five thematic domains by authors with subject-matter expertise in each area. In nursing education, ChatGPT demonstrates utility as an adaptive cognitive scaffold, supporting theoretical learning, simulation-based training and virtual patient encounters, though unregulated use poses risks to academic integrity and independent clinical reasoning. In clinical practice, LLMs can assist with preliminary symptom assessment and patient education material generation; however, performance deteriorates markedly in complex or data-sparse clinical scenarios and hallucination rates remain clinically significant. In workflow management, ChatGPT shows promise in reducing documentation burden and supporting administrative tasks, though data privacy obligations under frameworks such as GDPR constrain real-world deployment. Across all domains, concerns persist regarding algorithmic bias, professional accountability and the absence of clear medico-legal frameworks governing AI-related clinical errors. ChatGPT and related LLMs are best positioned as auxiliary tools that augment rather than replace professional nursing judgement. Safe and ethical integration requires the development of AI literacy curricula, institutionally governed deployment frameworks, mandatory human-in-the-loop verification protocols and longitudinal evaluation of patient safety outcomes. Nurses must play an active role in shaping the responsible adoption of generative AI in healthcare. 1. Nurses must treat AI-generated content as a preliminary draft requiring mandatory human verification before clinical or documentation use. 2. Institutions should prioritize closed-loop, enterprise-grade AI deployments over public platforms to ensure GDPR compliance. 3. AI literacy must be embedded in undergraduate and continuing nursing education curricula. 4. Longitudinal research on patient safety outcomes following real-world LLM deployment in nursing is urgently needed. As a narrative review, this article followed established guidance for the conduct and reporting of narrative reviews. There was no patient or public involvement in this narrative review.",
+      "authors": "Uchmanowicz I, Aldossary HM, Lee CS, Figura M, Jędrzejczyk M, De Maria M et al.",
+      "journal": "Journal of clinical nursing",
+      "pub_date": "Dec 2026",
+      "doi": "10.1111/jocn.70490",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42568338/",
+      "summary": "This narrative review looks at how ChatGPT and large language models are used in nursing education, clinical practice, and workflow management, based on literature from 2019 to 2026. The review finds these tools can support learning and reduce documentation tasks, but face limits like hallucination risks, privacy rules, and unclear accountability for errors. The authors say nurses should treat AI output as a draft needing human checks, and that AI literacy training and clearer governance are needed before wider use.",
+      "flags": [
+        "population_unclear"
+      ],
+      "topic": "NLP & Generative AI",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "42567076",
+      "title": "AIlessphobia, AI-supported self-regulated learning, and academic self-efficacy in nursing students: A structural equation modeling approach.",
+      "abstract": "Artificial intelligence (AI) technologies are increasingly integrated into higher education and influence students' learning behaviors. Although AI tools can support learning processes, excessive reliance on them may lead to AIlessphobia, defined as anxiety about completing academic tasks without AI support. Understanding how this emerging psychological factor relates to students' self-regulated learning and academic self-efficacy is particularly important in nursing education. This study aimed to examine the relationships between AIlessphobia, AI-enhanced self-regulated learning, and academic self-efficacy among undergraduate nursing students. A quantitative, descriptive, cross-sectional correlational design was employed. The study was conducted in two universities in Türkiye. A total of 503 undergraduate nursing students participated in the study. Data were collected using a Demographic Information Form, the AIlessphobia in Education Scale (AILPES), the AI-Enhanced Self-Regulated Learning Scale (AI-SRL), and the Academic Nurses' Self-Efficacy Scale (ANSEs). Descriptive statistics, Pearson correlation analysis, confirmatory factor analysis, and structural equation modeling were conducted using SPSS and AMOS to test the hypothesized relationships among the variables. Participants had a mean age of 20.88 ± 2.61 years, and 66.20% were female. Structural equation modeling indicated that AIlessphobia had a statistically significant but practically negligible negative effect on academic self-efficacy (β = -0.049, f2 = 0.002), accounting for less than 1% of its variance. AIlessphobia did not significantly predict AI-enhanced self-regulated learning (β = 0.046, p = .089), and AI-enhanced self-regulated learning did not significantly influence academic self-efficacy (β = -0.008, p = .729). Model fit indices indicated an acceptable, although not ideal, model fit (χ2/df = 3.899, RMSEA = 0.076, CFI = 0.936, TLI = 0.916). The findings suggest that AIlessphobia may be modestly associated with lower academic self-efficacy among nursing students; however, this relationship appears to have limited practical impact. AI-enhanced self-regulated learning did not mediate this relationship. These findings highlight the importance of promoting balanced AI use and supporting students' independent learning skills in nursing education.",
+      "authors": "Semerci Şahin R, Akdeniz Kudubeş A, Çınar Özbay S, Durmuş Sarıkahya S",
+      "journal": "Nurse education today",
+      "pub_date": "Dec 2026",
+      "doi": "10.1016/j.nedt.2026.107313",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42567076/",
+      "summary": "This cross-sectional study surveyed 503 undergraduate nursing students in Türkiye to examine links between AIlessphobia (anxiety about working without AI), AI-supported self-regulated learning, and academic self-efficacy. Structural equation modeling found AIlessphobia had a statistically significant but practically negligible negative effect on self-efficacy, and it did not predict self-regulated learning, which also did not affect self-efficacy. The findings suggest nursing education should encourage balanced AI use alongside independent learning skills.",
+      "flags": [],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "42561658",
+      "title": "Graduate nursing students' perspectives on artificial intelligence in education: A photovoice qualitative study.",
+      "abstract": "Artificial intelligence (AI) is becoming an integral part of nursing education; however, the perspectives of graduate nursing students on its use remain underexplored. This study aimed to examine graduate nursing students' views on AI in nursing education. A qualitative phenomenological design incorporating the photovoice method was adopted. Fifteen graduate nursing students from a state university were recruited between 01 March 2025 and 30 May 2025. Data were analyzed using thematic analysis in accordance with Braun and Clarke's approach. Analysis yielded five main themes and 17 subthemes: (1) Areas of AI application in nursing education, (2) Perceived advantages of AI, (3) Perceived disadvantages of AI, (4) Recommendations for effective AI integration in nursing education, and (5) Future directions for AI in nursing education. Participants viewed AI as a tool to enhance the quality and effectiveness of nursing education, while emphasizing the importance of ethical sensitivity and protection of professional identity. The use of photovoice method enriched and deepened these insights.",
+      "authors": "Düzgün N, Mercan Annak İ",
+      "journal": "Nurse education today",
+      "pub_date": "Dec 2026",
+      "doi": "10.1016/j.nedt.2026.107321",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42561658/",
+      "summary": "Researchers explored how 15 graduate nursing students at a state university viewed AI in nursing education, using a photovoice qualitative approach. Students identified AI's uses, benefits, and drawbacks, and offered ideas for integrating it effectively while protecting ethics and professional identity. This gives nursing informatics insight into student perspectives that can guide thoughtful AI adoption in education.",
+      "flags": [],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "42537407",
+      "title": "Artificial intelligence in nursing education: A contemporary issue for ethical, safe, and human-centered curriculum reform.",
+      "abstract": "There is a growing acceptance of using artificial intelligence in health care, education, and clinical practice. Artificial intelligence will be used in learning personalization, clinical case design, simulations, academic writing, and feedback to the learner. However, there is a gap in the readiness of students, instructors, curriculum, and standards for safe patient care because of the rapid development of such technology. Artificial intelligence should be viewed as more than simply a threat to digital literacy and academic integrity as highlighted in this Contemporary Issues article. In practice, nurses have to understand how to safely use artificial intelligence, since artificial intelligence should be considered to be an essential component of nursing education, ethics, and practice. Its unique contribution is a three-level accountability system that connects epistemic accountability (verification and clinical reasoning), relational accountability (compassionate, person-centered care), and professional responsibility (ethics, governance, and transparency). This article within this paradigm identifies four nursing curriculum priorities: artificial intelligence literacy, assessment redesign, ethical governance, and faculty development, all of which have consequences for educators, institutional leaders, and legislators.",
+      "authors": "Abuhammad S",
+      "journal": "Nurse education today",
+      "pub_date": "Dec 2026",
+      "doi": "10.1016/j.nedt.2026.107310",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42537407/",
+      "summary": "This contemporary issues article discusses the gap in readiness among nursing students, instructors, and curricula for safe use of artificial intelligence in education and practice. The author proposes a three-level accountability framework (epistemic, relational, professional) and identifies four curriculum priorities: AI literacy, assessment redesign, ethical governance, and faculty development. This matters because it offers educators and policymakers a structure for integrating AI safely and ethically into nursing training.",
+      "flags": [
+        "population_unclear",
+        "setting_unclear"
+      ],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "42535866",
+      "title": "Ethical Risks and Governance Directions of Conversational Artificial Intelligence in Nursing Triage and Patient Education: Shared Foundations and Contextual Differences.",
+      "abstract": "To provide an early-stage integrative synthesis of shared and scenario-specific ethical risks of Conversational Artificial Intelligence in nursing triage and patient education, and to synthesize governance directions and limitations discussed in the current literature. A systematic integrative review following the Whittemore-Knafl framework and PRISMA guidelines. Eight databases were searched. Two researchers independently conducted screening, data extraction, and thematic coding, followed by inductive synthesis. Quality appraisal used design-appropriate tools according to article type. Ethical risks were analysed within and across scenarios. Registered in PROSPERO (CRD420251079144). Nine articles were included (four on nursing triage; five on patient education), comprising two empirical studies, four reviews, two randomized controlled trial protocols, and one debate paper. Both scenarios shared six common ethical challenges: data privacy and security, over-reliance and deskilling, training-data bias and stigma reproduction, lack of empathy and emotional interaction capability, algorithmic black box and insufficient interpretability, and blurred accountability and regulatory gaps. Nursing triage presented additional risks including assessment inaccuracy, contextual misunderstanding, lack of personalization, superficially plausible misguidance and insufficient clinician trust. Patient education revealed four distinct issues: misleading information, digital accessibility gaps, cross-cultural and multilingual adaptation, and fairness and health inequality. Six shared governance directions were synthesized-human oversight and manual review, improvement of legal policies and industry standards, enhanced transparency and interpretability, continuous algorithm optimization and scientific validation, the human-machine balance principle, and capacity building for healthcare professionals. The literature also suggested scenario-specific reinforcements for triage and education. Ethical risks of Conversational Artificial Intelligence in nursing show both common and scenario-dependent patterns. Given the limited and heterogeneous evidence base, the identified governance directions should be viewed as preliminary pathways requiring further validation. This review offers evidence-informed ethical insights and scenario-based governance references to support safe, equitable and human-centred application of Conversational Artificial Intelligence in nursing practice. Not applicable.",
+      "authors": "Cao Y, Tang Y, Deng L, Liu X, Feng Z, Gao Y",
+      "journal": "Journal of advanced nursing",
+      "pub_date": "Dec 2026",
+      "doi": "10.1111/jan.70691",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42535866/",
+      "summary": "This integrative review examined nine studies on ethical risks of Conversational AI used in nursing triage and patient education. It found six shared risks, including privacy concerns, bias, and unclear accountability, plus risks specific to each setting, and outlined six common governance directions like human oversight and transparency. For nursing informatics, this offers early, though preliminary, guidance on managing AI risks safely across different care contexts.",
+      "flags": [
+        "population_unclear"
+      ],
+      "topic": "AI Ethics & Governance",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "42528001",
+      "title": "Do Large Language Models Support Nursing Care Planning? A Scoping Review of Applications, Evaluation Approaches and Outcomes.",
+      "abstract": "To examine the overall performance of large language models (LLMs) in generating nursing care plans, clarify their role in nursing practice and identify directions for future research. This study conducted a scoping review in accordance with Arksey and O'Malley's methodological framework. Five electronic databases were systematically searched: Web of Science Core Collection, PubMed, Scopus, CINAHL and IEEE Xplore. The search was limited to studies published between 1 June 2018 and 5 April 2026. Fifteen studies were included. Existing studies primarily used nonreal patient cases and evaluated the textual quality of model-generated nursing care plans across a range of specialties. None examined LLM use within real-world clinical nursing workflows. Evaluation criteria mainly focused on accuracy, information quality and reliability, and readability. The strengths of LLMs in nursing care planning were concentrated in text organization, standardized terminology matching, and the initial drafting of nursing goals and interventions. However, important challenges remain, including privacy, hallucination, and bias. LLMs may serve as assistive tools for generating initial drafts of nursing care plans, but they cannot yet replace nurses' clinical judgement. Future research should further refine evaluation frameworks and examine the impact of LLM-generated nursing care plans within real-world nursing workflows. Nurse-led human-AI collaboration should be emphasized to support the responsible translation of LLM-assisted nursing care planning into practice. This scoping review highlights that, at present, LLMs can only serve as assistive tools in the development of nursing care plans, while nurses remain the primary decision-makers. It also underscores the need to enhance nurses' AI literacy to strengthen human-AI collaboration and facilitate the integration of LLMs as valuable supportive tools in nursing practice. No patient or public contribution.",
+      "authors": "Zeng J, Zhu X, Shen S, Li S, Liu X, Zhang Q et al.",
+      "journal": "Journal of clinical nursing",
+      "pub_date": "Dec 2026",
+      "doi": "10.1111/jocn.70478",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42528001/",
+      "summary": "This scoping review looked at 15 studies on how large language models (LLMs) perform when generating nursing care plans, mostly using nonreal patient cases. LLMs showed strength in organizing text, matching standardized terminology, and drafting initial goals and interventions, but challenges like privacy, hallucination, and bias remain, and no studies tested LLMs in real clinical workflows. This means LLMs can assist with drafting care plans, but nurses must remain the primary decision-makers, and future research should test real-world use and support nurse AI literacy.",
+      "flags": [
+        "population_unclear"
+      ],
+      "topic": "NLP & Generative AI",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "42520657",
+      "title": "The attention crisis in nursing education predates generative AI.",
+      "abstract": "Generative artificial intelligence [GenAI] is increasingly treated as a primary explanation for students' perceived difficulties with sustained attention in nursing education. The author contends that such a framing risks misdiagnosing a longerstanding educational concern. While GenAI raises legitimate issues related to misinformation, overreliance, academic integrity, privacy, and critical thinking, students' attentional difficulties should also be understood within the broader history of the attention economy, short-form media, and digitally saturated learning environments. Drawing on literature on sustained attention, cognitive effort, attention regulation, digital distraction, short-form media, and GenAI in healthcare education, the author highlights a chronological mismatch between the recent emergence of widely accessible GenAI tools and earlier shifts in digital environments that reward novelty, rapid attentional switching, and low-friction engagement. Rather than reducing the issue to shortened attention span, the author examines how digitally saturated learning environments reshape sustained attention, attention regulation, and tolerance for cognitive effort in nursing education. This reframing matters because nursing education depends on students' capacity to sustain attention during clinical reasoning, patient assessment, communication, documentation, simulation-based learning, and safe decision-making. GenAI may amplify or make visible pre-existing challenges, but restriction alone is unlikely to address the broader attentional conditions shaping students' learning. Thus, the author calls for attention-supportive pedagogy that scaffolds cognitive effort, makes reasoning visible, supports digital and AI literacy, and deliberately cultivates sustained attention, critical evaluation, and clinical judgment in nursing education. Drawing on literature on sustained attention, cognitive effort, attention regulation, digital distraction, short-form media, and GenAI in healthcare education, the author highlights a chronological mismatch between the recent emergence of widely accessible GenAI tools and earlier shifts in digital environments that reward novelty, rapid attentional switching, and lowfriction engagement. Rather than treating declining attention span as a fixed cognitive trait or uniform population-level decline, the paper focuses on difficulties with sustained attention and attention regulation in contemporary nursing education. This reframing matters because nursing education depends on students' capacity to sustain attention during clinical reasoning, patient assessment, communication, documentation, simulation-based learning, and safe decision-making. GenAI may amplify or make visible pre-existing challenges, but restriction alone is unlikely to address the broader attentional conditions shaping students' learning. The paper therefore calls for attention-supportive pedagogy that scaffolds cognitive effort, makes reasoning visible, supports digital and AI literacy, and deliberately cultivates sustained attention, critical evaluation, and clinical judgment in nursing education.",
+      "authors": "Jang G",
+      "journal": "Nurse education today",
+      "pub_date": "Dec 2026",
+      "doi": "10.1016/j.nedt.2026.107303",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42520657/",
+      "summary": "This paper examines claims that generative AI (GenAI) causes nursing students' attention problems, arguing instead that digital media and short-form content shaped attention habits before GenAI existed. The author finds restricting GenAI alone won't fix underlying attention regulation challenges affecting clinical reasoning and decision-making. This matters because nursing education needs pedagogy that builds sustained attention and critical evaluation skills, not just AI restrictions.",
+      "flags": [
+        "population_unclear",
+        "setting_unclear"
+      ],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "42517245",
+      "title": "Artificial Intelligence Technologies Supporting Clinical Judgement in Nursing: A Scoping Review.",
+      "abstract": "To map and analyse how artificial intelligence technologies interact with and support clinical judgement processes in nursing across practice and educational contexts. Scoping review. JBI methodology for scoping reviews. An electronic search was conducted on 1 July 2025 across MEDLINE, CINAHL, Scopus, Web of Science, and IEEE Xplore to identify studies published since January 2015. Additional sources of grey literature included ProQuest Dissertations & Theses Global, preprint servers (medRxiv and arXiv), and websites of relevant organisations. Eleven studies were included. Mapped against Tanner's Clinical Judgement Model, AI applications predominantly supported early cognitive phases (noticing and interpreting) through predictive models and decision support systems, while responding and reflecting phases received minimal attention. Current AI research in nursing concentrates on computational pattern recognition, with the reflective processes central to expertise development remaining largely unexamined. Future research should examine how AI influences nurses' cognitive and interpretative processes across all phases of clinical judgement, with primary studies in nursing education representing a particularly underdeveloped priority. The integration of artificial intelligence into nursing practice should be guided by a clear understanding of how these technologies support clinical judgement. Artificial intelligence-enabled tools must be rigorously developed, implemented, and evaluated to enhance nurses' reasoning processes while safeguarding patient safety, professional autonomy, and quality of care. Research on artificial intelligence in nursing rarely employs theoretical frameworks of clinical judgement, limiting understanding of how these technologies interact with cognitive processes central to professional expertise. This review provides a theoretically grounded synthesis, identifying research gaps and implementation priorities for AI development aligned with nursing clinical judgement. PRISMA-ScR. This study did not include patient or public involvement in its design, conduct or reporting. Protocol registered in Open Science Framework (https://osf.io; DOI: https://doi.org/10.17605/OSF.IO/UH7RA), and subsequently published in a peer-reviewed journal, DOI: https://doi.org/10.62741/ahrj.v2i4.73.",
+      "authors": "Alves JCF, de Azevedo ARR, Encarnação RMC, da Silva Pais-Vieira CF, Alves PJP",
+      "journal": "Journal of advanced nursing",
+      "pub_date": "Dec 2026",
+      "doi": "10.1111/jan.70670",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42517245/",
+      "summary": "This scoping review examined 11 studies on how AI technologies support nurses' clinical judgement in practice and education settings, using Tanner's Clinical Judgement Model as a framework. The review found that AI mostly supports early stages like noticing and interpreting data, while the responding and reflecting stages get little research attention. This gap matters because it shows nursing informatics research needs to explore how AI affects reflective reasoning, not just pattern recognition, especially in nursing education.",
+      "flags": [
+        "population_unclear"
+      ],
+      "topic": "Clinical Decision Support",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "42497515",
+      "title": "Educational strategies for integrating nursing informatics into undergraduate nursing curricula: A scoping review.",
+      "abstract": "The expansion of nursing informatics is a key development in the age of healthcare digital transformation. Nursing informatics integrates computer science, information management, and nursing science. Nursing informatics, an emerging discipline, significantly enhances nursing practice, education, research, and administration, improving care quality and patient safety by converting data into meaningful insights that reflect organisational efficiency and effective healthcare delivery. The researchers conducted a scoping review from March 2025 to October 2025, encompassing five electronic databases: CINAHL, ERIC, ScienceDirect, ProQuest, and Google Scholar. The review followed the Arksey & O'Malley framework and the Joanna Briggs Institute (JBI) methodological guidelines and was reported using the PRISMA-ScR extension (PRISMA for Scoping Reviews). The inquiry also included grey literature. The search was confined to accessible sources with full-text availability, published in English from 2015 to 2025. The screening and selection of sources were conducted by two separate reviewers, with a third mediator reviewing any conflicts. The two principal reviewers executed the data extraction and thematic analysis. Out of 1311 identified sources, 168 duplicates were removed, and 1143 underwent title and abstract screening, leading to the exclusion of 1044 sources. Consequently, 99 records remained, of which 84 were excluded for specific reasons, leaving 15 records included in the final review. Data were charted on authors; year and country of publication; study design (MMAT category); key competences; integration strategies/models; identified barriers/facilitators; and key outcomes. The findings identified four key themes: (1) a pervasive competency gap, (2) systemic and curricular limitations, (3) active and experiential learning strategies and (4) critical success factors and barriers. This review maps the landscape of knowledge regarding the integration of informatics into nursing curricula. The evidence provided a synthesis of existing information on nursing curriculum informatics. The findings identify four major themes, highlight key gaps, and outline future directions for addressing these gaps. Outdated institutional practices, redundant instructional methods, and faculty resistance were identified as barriers to effective nursing informatics training.",
+      "authors": "Malape G, Downing C",
+      "journal": "Nurse education today",
+      "pub_date": "Dec 2026",
+      "doi": "10.1016/j.nedt.2026.107309",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42497515/",
+      "summary": "This scoping review examined 15 studies on how nursing informatics is integrated into undergraduate nursing curricula. The authors found a persistent competency gap, curricular and systemic limitations, use of active learning strategies, and key success factors and barriers, including outdated practices and faculty resistance. These findings map current knowledge and point to gaps that nursing education and informatics research could address.",
+      "flags": [
+        "population_unclear"
+      ],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "42485878",
+      "title": "The relationship between AI dependency and critical thinking disposition in nursing students: The mediating role of metacognitive ability and the moderating role of academic self-efficacy.",
+      "abstract": "Artificial intelligence tools are increasingly integrated into nursing education. They bring great potential to improve learning efficiency and access to information. However, whether over-reliance on artificial intelligence affects the development of critical thinking remains to be verified. Critical thinking is a core competency for clinical decision-making and safe nursing practice. Although existing evidence suggests a negative association between AI dependency and higher-order cognitive abilities, the underlying mechanisms remain unclear. In particular, the roles of internal cognitive processes and individual psychological characteristics are not well understood. Existing research has largely focused on external factors related to technology adoption. Less attention has been paid to how AI dependency affects metacognitive functioning or the moderating role of academic self-efficacy. There is a particular lack of in-depth research on nursing students, a group that faces multiple cognitive demands from theoretical study, clinical practice, and professional preparation. This study aimed to explore the relationship between artificial intelligence dependency and critical thinking disposition among nursing students. It examined the mediating role of metacognitive ability and the moderating role of academic self-efficacy. The goal was to reveal the underlying mechanism of this relationship. A questionnaire survey was conducted among nursing students using the Artificial Intelligence Dependence Questionnaire (assessing independent variable: AI dependency), the Metacognitive Ability Scale (assessing mediator: metacognitive ability), the Critical Thinking Disposition Scale (assessing dependent variable: critical thinking disposition), and the Academic Self-Efficacy Scale (assessing moderator: academic self-efficacy). Moderated mediation analysis was performed using Model 5 in the SPSS macro program PROCESS. Structural equation modeling and simple slope analysis were used to examine the path relationships and moderating effects among the variables. The direct predictive effect of artificial intelligence dependency on critical thinking disposition was not significant (β = 0.021, P = 0.325). However, the indirect effect through metacognitive ability was significant. This indicated that metacognitive ability played an indirect-only mediating role in this sample between the two. Academic self-efficacy played a negative moderating role in the path from artificial intelligence dependency to metacognitive ability (β = -0.008, P < 0.01). It also played a negative moderating role in the path from metacognitive ability to critical thinking disposition (β = -0.003, P < 0.05). Simple slope analysis showed that for students with low academic self-efficacy, the positive predictive effect of artificial intelligence dependency on metacognitive ability was stronger (β = 0.218, P < 0.01). Similarly, the positive predictive effect of metacognitive ability on critical thinking disposition was also stronger for this group. For students with high academic self-efficacy, the positive effects in both paths were weakened. Artificial intelligence dependency was indirectly associated with critical thinking disposition in nursing students through the indirect-only mediating role of metacognitive ability. Academic self-efficacy played a negative moderating role in both the first and second halves of the model. This model revealed a differentiated mechanism through which artificial intelligence dependency affects critical thinking. For students with low academic self-efficacy, AI dependency may serve as a form of cognitive compensation by activating metacognition. For students with high academic self-efficacy, the positive effects of AI dependency were relatively limited. Rather than simply encouraging or restricting AI use, nursing educators should adopt differentiated guidance strategies based on students' self-efficacy levels-supporting metacognitive engagement for low-efficacy students while fostering critical evaluation of AI outputs for high-efficacy students. The goal is to promote reflective AI use that strengthens metacognitive skills, rather than passive dependence.",
+      "authors": "Wang X, Zhang R, Fan X, Huang Y",
+      "journal": "Nurse education today",
+      "pub_date": "Dec 2026",
+      "doi": "10.1016/j.nedt.2026.107289",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42485878/",
+      "summary": "This survey study examined nursing students and asked how AI dependency relates to critical thinking, testing metacognitive ability as a mediator and academic self-efficacy as a moderator. AI dependency did not directly predict critical thinking, but it worked indirectly through metacognitive ability, and this effect was stronger for students with lower academic self-efficacy. This suggests nursing educators may need different guidance strategies depending on students' self-efficacy levels when teaching AI use.",
+      "flags": [
+        "setting_unclear"
+      ],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "cinahl:3",
+      "title": "AI Utilization and Clinical Judgment: Predictors of Caring Behavior Among Nursing Students.",
+      "abstract": "Background: Nursing education requires integrating technology, clinical reasoning, and compassionate care. As artificial intelligence (AI) utilization expands, its role in shaping compassionate care in nursing education remains unclear. This study examined AI utilization and clinical judgment as predictors of caring behavior among nursing students. Method: This cross-sectional study involved 395 undergraduate nursing students, selected conveniently from higher education institutions (HEIs) in the Philippines. Validated instruments were used in measuring perceived AI utilization, clinical judgment, and caring behavior. Data were analyzed using descriptive statistics, Pearson's r, and hierarchical regression. Results: Moderate levels of perceived AI utilization and high levels of clinical judgment and caring behavior were observed. Perceived AI utilization and clinical judgment capability were significantly, positively associated and were significant predictors of caring behavior, with the model explaining 23.9% of the variance. Conclusion: Integrating AI-supported learning with strategies that enhance clinical judgment may strengthen both technological competence and compassionate care among nursing students.",
+      "authors": "Kulintang, Mohammed Bien M.\n                Ngo, Andrew D.\n                Department of Nursing Administration and Education, College of Nursing, Shaqra University, Dawadmi, Riyadh, Saudi Arabia\n                College of Nursing, University of the Immaculate Conception, Davao City, Philippines\n                Department of Community, Psychiatric, and Mental Health Nursing, College of Nursing, Qassim University, Buraydah, Qassim, Saudi Arabia.",
+      "journal": "Journal of Nursing Education",
+      "pub_date": "Dec2",
+      "doi": "",
+      "pubmed_url": "https://scholar.google.com/scholar?q=AI%20Utilization%20and%20Clinical%20Judgment%3A%20Predictors%20of%20Caring%20Behavior%20Among%20Nursing%20Students.",
+      "source": "CINAHL",
+      "summary": "This cross-sectional study surveyed 395 undergraduate nursing students in Philippine higher education institutions to see how perceived AI utilization and clinical judgment relate to caring behavior. Both factors were positively linked to caring behavior and together explained 23.9% of its variance. This suggests that combining AI-supported learning with clinical judgment training may help nursing students build both technical skill and compassionate care.",
+      "flags": [],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "cinahl:5",
+      "title": "AI assistants for cancer pain management: A comparative evaluation of ChatGPT and Gemini responses in terms of response quality and readability.",
+      "abstract": "Background: Cancer pain is common and distressing in oncology patients, who often seek management information via online and AI-based tools. Objective: This study aimed to evaluate the quality and readability of responses provided by ChatGPT-4 and Gemini-2 to frequently asked questions regarding cancer pain Methods: On April 15, 2025, responses were collected from each artificial intelligence (AI) model using a set of frequently asked questions about cancer pain. These questions were selected based on expert input from oncology and pain management specialists. A total of ten questions were asked, and the responses were evaluated by eleven independent experts using a four-point Likert scale assessing accuracy, completeness, relevance, and clinical usefulness. Readability levels were analyzed using the Flesch–Kincaid Grade Level via WordCalc software. Results: According to statistical analyses, significant differences were found in questions 2 (z = −2.583, p = 0.010), 3 (z = −2.927, p = 0.003), 5 (z = −2.583, p = 0.010), 7 (z −2.693, p = 0.007), 8 (z = −2.820, p = 0.005) and 9 (z = −2.529, p = 0.011). On the other hand, no statistically significant difference was found in questions 1, 4, 6 and 10, which shows that the models produced answers with similar quality levels for some questions. Conclusion: ChatGPT-4 produces content across a more consistent range of reading levels, whereas Gemini-2 shows a wider variation in reading levels and may be more sensitive to different types of prompts. The use of AI models in responding to cancer pain queries may contribute to better patient education and potentially support clinical decision-making in pain management.",
+      "authors": "Duzova, Mursel\n                Saygili Duzova, Ulku\n                Cihan, Emine\n                Sahbaz Pirincci, Cansu\n                Faculty of Medicine, Department of Radiation Oncology, Selcuk University, Konya, Turkey\n                Faculty of Nursing, Selcuk University, Konya, Türkiye\n                Department of Therapy and Rehabilitation, Physiotherapy Program, Vocational School of Health Sciences, Selcuk University, Konya, Türkiye\n                Gulhane Faculty of Physiotherapy and Rehabilitation, University of Health Sciences, Ankara, Türkiye",
+      "journal": "Work",
+      "pub_date": "Dec2",
+      "doi": "",
+      "pubmed_url": "https://scholar.google.com/scholar?q=AI%20assistants%20for%20cancer%20pain%20management%3A%20A%20comparative%20evaluation%20of%20ChatGPT%20and%20Gemini%20responses%20in%20terms%20of%20response%20quality%20and%20readability.",
+      "source": "CINAHL",
+      "summary": "This study compared ChatGPT-4 and Gemini-2 responses to ten common questions about cancer pain, rated by eleven experts on accuracy, completeness, relevance, and usefulness, plus readability scores. Six of ten questions showed significant differences between models; ChatGPT-4 showed more consistent reading levels, while Gemini-2 varied more. This suggests AI chatbots may support patient education on cancer pain, but response quality and readability vary by question and model.",
+      "flags": [
+        "population_unclear"
+      ],
+      "topic": "Patient-Facing AI",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "cinahl:9",
+      "title": "Exploring rehabilitation therapists' knowledge and perspectives on the use of artificial intelligence and machine learning for persons post-stroke.",
+      "abstract": "Background: The integration of artificial intelligence (AI) and machine learning (ML) within the clinical work of rehabilitation therapists in post stroke rehabilitation has the potential to transform their work performance, habits, and routines. The impact could potentially enhance integration of assessment/data analysis, personalizing therapies, documentation, and promoting home program adherence. Objective: This study assesses occupational and physical therapists' current perspectives on AI/ML in post-stroke clinical rehabilitation and examines perceived barriers to potential application of AI/ML in their clinical work. Methods: This mixed methods study includes quantitative survey data collected pre/post an AI/ML educational webinar, as well as qualitative focus group analysis that includes therapist attitudes and experiences with AI/ML, practical applications to using AI/ML, as well as the difficulties associated. The recruited therapists include occupational and physical therapy practitioners from the United States and Asia. Individuals included in the study had to have a caseload of 30% persons with stroke. Results: Four key themes emerged from qualitative analysis: 1) current clinical work practice and identified gaps, 2) current therapists' perceptions of AI/ML, 3) perceived future of AI/ML in clinical work practices and 4) steps needed for implementation. Survey data reporting frequencies of technology use and AI/ML perceptions are integrated into qualitative findings. Conclusions: Therapists can articulate potential future uses for AI/ML technology in post-stroke rehabilitation, however, remain uncertain about when, how, and at what cost utilization will be supported in clinical work environments. Therapists desire education and support to utilize the evolving technologies in practice.",
+      "authors": "Donoso Brown, Elena V\n                Lee, Min Hun\n                Stepansky, Kasey\n                Fairchild, Hannah\n                Mikula, Kaia\n                Del Vecchio, Mia\n                Halyama, Robert\n                Occupational Therapy, Duquesne University, Pittsburgh, USA\n                Computing and Information Systems Department, Singapore Management University, Singapore, Singapore\n                Neuroscience, Notre Dame University, North Bend, USA",
+      "journal": "Work",
+      "pub_date": "Dec2",
+      "doi": "",
+      "pubmed_url": "https://scholar.google.com/scholar?q=Exploring%20rehabilitation%20therapists%27%20knowledge%20and%20perspectives%20on%20the%20use%20of%20artificial%20intelligence%20and%20machine%20learning%20for%20persons%20post-stroke.",
+      "source": "CINAHL",
+      "summary": "This mixed methods study explored occupational and physical therapists' knowledge and views on AI/ML use in post-stroke rehabilitation, using surveys and focus groups with therapists from the US and Asia who treat stroke patients. Therapists identified possible future uses for AI/ML but felt unsure when, how, or at what cost these tools would be supported in clinical settings, and they wanted more education and support. This highlights a need for training resources before AI/ML tools can be adopted in rehabilitation practice.",
+      "flags": [],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "cinahl:10",
+      "title": "Authorship, moral responsibility, and generative AI in nursing.",
+      "abstract": "The growing integration of generative artificial intelligence into academic writing has generated ethical concern regarding authorship, responsibility, and professional integrity in nursing scholarship. Much existing discourse treats AI use as either inherently deceptive or inherently efficient, framing the ethical problem in terms of technological novelty rather than moral structure. This framing obscures a more fundamental normative question: under what conditions does AI-assisted writing preserve, rather than undermine, moral responsibility and professional trust? This paper advances a normative analysis grounded in first principles of moral agency, responsibility, and authorship. It argues that authorship is a moral status defined by accountability for claims, interpretations, and consequences, rather than by sole textual production. Drawing on established scholarly practices involving research assistants, statisticians, editors, technical writers, and other non-authorial contributors, the paper conceptually distinguishes the roles of author, writer, editor, and assistant, and situates generative AI within this long-standing division of academic labor. On this basis, AI is analyzed as a delegated instrument rather than an author or moral agent. The central normative claim is that AI-assisted writing is ethically permissible if and only if authorship, responsibility, and verification remain fully human and transparent. Ethical failure arises not from the use of AI itself, but from the displacement, obscuring, or abdication of moral responsibility. The paper addresses common objections concerning dilution of authorship, the analogy between AI and human assistants, the feasibility of verification, and the relevance of international variation in authorship norms. The analysis concludes by examining implications for nursing scholarship, faculty mentorship, editorial standards, and professional trust. It argues that disciplined role clarity, verification, and transparency provide a more ethically robust response to AI-assisted writing than prohibition, concealment, or reliance on technological exceptionalism.",
+      "authors": "Zakhari, Raymond\n                Hunter-Bellevue School of Nursing, City University of New York (CUNY), New York, NY, USA",
+      "journal": "Nursing Ethics",
+      "pub_date": "Dec2",
+      "doi": "",
+      "pubmed_url": "https://scholar.google.com/scholar?q=Authorship%2C%20moral%20responsibility%2C%20and%20generative%20AI%20in%20nursing.",
+      "source": "CINAHL",
+      "summary": "This paper examines the ethics of using generative AI in nursing academic writing, asking when AI assistance supports rather than undermines moral responsibility. It argues that authorship means accountability, not just writing text, and that AI use is ethical only when humans keep full responsibility, verification, and transparency. This matters for nursing scholarship because it suggests clear roles and disclosure, not bans, best protect professional trust.",
+      "flags": [
+        "population_unclear",
+        "setting_unclear"
+      ],
+      "topic": "AI Ethics & Governance",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "cinahl:11",
+      "title": "AI prompting training in social work education: An environmental scan and proposed framework.",
+      "abstract": "Background: As generative artificial intelligence (AI) becomes increasingly harnessed in the helping professions, social workers are considering the usefulness of these tools while navigating how AI use aligns with their profession's values. AI prompting is the practice of crafting strategic questions, instructions, or context cues to guide large language models (LLMs) in producing outputs. AI prompting competency involves the ability to design, refine, and evaluate prompts to generate useful and professionally aligned outputs. Despite its growing usage and presence, AI prompting competency in social work settings often lacks standardized training, raising ethical concerns regarding how its use aligns with the profession's core tenets. Objective: This paper explores the potential introduction of AI prompt training in social work education. Method: This paper presents the results of an environmental scan of scholarship on AI literacy and prompting training in social work and related fields. The results of this scan are then used to inform a proposed conceptual framework to guide AI prompting training in the field of social work, presented with a case study. Results: The conceptual model is presented as a starting point in educational settings that can be refined and problematized by researchers and educators to standardize prompting training in the field of social work. Conclusions: It is essential that the social work profession develops consistent competencies and training for prompting and ethical decision-making which enhance AI literacy. This paper employed a conceptual framework to serve as a bridge between AI prompting skill development and social work ethical decision-making.",
+      "authors": "Richardson, Monte-Angel\n                Arizona State University, Tempe, AZ, USA",
+      "journal": "Work",
+      "pub_date": "Dec2",
+      "doi": "",
+      "pubmed_url": "https://scholar.google.com/scholar?q=AI%20prompting%20training%20in%20social%20work%20education%3A%20An%20environmental%20scan%20and%20proposed%20framework.",
+      "source": "CINAHL",
+      "summary": "This paper looks at how social work education can teach AI prompting skills, using an environmental scan of existing literature on AI literacy and prompting training. The authors propose a conceptual framework and case study to guide training that connects prompting skills with social work ethics. While this study focuses on social work, it points to a similar need in nursing informatics: building standardized AI prompting competencies tied to professional values.",
+      "flags": [
+        "population_unclear",
+        "setting_unclear"
+      ],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "cinahl:17",
+      "title": "Nursing Students' Ethical Perspectives on Artificial Intelligence: Implications for Nursing Education.",
+      "abstract": "Background: As artificial intelligence (AI) increasingly transforms health care delivery, nursing education must prepare students to engage with this technology in ethically responsible and human-centered ways. This study explored nursing students' ethical perspectives on AI and their concerns regarding its future integration into nursing practice. Method: An exploratory qualitative study was conducted with fourth-year nursing students (n = 18) selected through purposive sampling. Data were collected through semistructured interviews and analyzed using thematic analysis. Results: Five main themes emerged: (1) functional contributions of AI to learning and clinical processes; (2) perceived clinical risks; (3) human-centered and holistic care; (4) ethics of care principles and ethical risks; and (5) inequality and justice in health care. Conclusion: Students expressed a balanced and cautious perspective, recognizing the potential benefits of AI while emphasizing the preservation of professional judgment, ethical responsibility, and human-centered care in nursing education and practice.",
+      "authors": "Yıldırım, Duygu\n                Polat, Selin\n                Department of Nursing, Faculty of Health Sciences, İzmir Katip Çelebi University\n                Department of Nursing, Faculty of Health Sciences, İzmir Katip Çelebi University, İzmir, Türkiye.",
+      "journal": "Journal of Nursing Education",
+      "pub_date": "Dec2",
+      "doi": "",
+      "pubmed_url": "https://scholar.google.com/scholar?q=Nursing%20Students%27%20Ethical%20Perspectives%20on%20Artificial%20Intelligence%3A%20Implications%20for%20Nursing%20Education.",
+      "source": "CINAHL",
+      "summary": "This qualitative study interviewed 18 fourth-year nursing students to explore their ethical views on AI in nursing practice. Students described both benefits of AI for learning and clinical work and concerns about clinical risks, loss of human-centered care, ethical issues, and health inequality. This suggests nursing education should address AI's ethical dimensions while preserving professional judgment and compassionate care.",
+      "flags": [],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "cinahl:18",
+      "title": "Automation Complacency in Radiography Education: AI Literacy and Assessment Design to Address Overreliance.",
+      "abstract": "The integration of artificial intelligence (AI) into radiography is accelerating. In 2024, the Consensus Committee on the Future of Medical Imaging and Radiation Therapy recommended making AI education a mandatory curricular component. As radiography programs prepare students to work alongside clinical AI systems, educators face a parallel challenge: incorporating AI into teaching and learning without allowing it to substitute for the cognitive processes students are expected to develop. Automation complacency is a well-documented phenomenon in human interaction with automated systems and provides a framework for considering the potential risks of AI overreliance among students and educators. The purpose of this case report was to provide radiography educators with a practical framework for addressing AI overreliance. The report extends the concept of automation complacency from clinical practice to the educational environment. It also presents an AI literacy framework consisting of five competencies informed by clinical AI evaluation methodology and mapped to relevant professional content domains. Finally, three course-based exemplars illustrate transferable principles for assessment design. The report frames AI integration as a risk management rather than a prohibition problem. It encourages programs to embed AI literacy within existing coursework and use assessment designs that pair written deliverables with external validation, live defense, or scaffolded development. Educator judgment remains central to evaluating student learning.",
+      "authors": "Hermiller, Jordan\n                Instructor, The Ohio State University.\n                Adjunct Faculty, Mercy College of Ohio.\n                Technical Manager, Agfa Radiology Solutions, North America.",
+      "journal": "Radiologic Science & Education",
+      "pub_date": "Dec2",
+      "doi": "",
+      "pubmed_url": "https://scholar.google.com/scholar?q=Automation%20Complacency%20in%20Radiography%20Education%3A%20AI%20Literacy%20and%20Assessment%20Design%20to%20Address%20Overreliance.",
+      "source": "CINAHL",
+      "summary": "This case report addresses how radiography educators can prevent AI overreliance, or 'automation complacency,' among students as AI becomes part of clinical imaging practice. The authors propose a five-competency AI literacy framework and three course examples that pair written work with validation, live defense, or scaffolded development. This offers nursing informatics educators a transferable model for teaching AI literacy while keeping human judgment central to learning.",
+      "flags": [
+        "population_unclear",
+        "setting_unclear"
+      ],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "cinahl:21",
+      "title": "Machine learning prediction of IVF outcomes in unexplained infertility.",
+      "abstract": "Objective: To develop and evaluate machine learning (ML) models to predict clinical pregnancy (CP) outcomes in couples with unexplained infertility (UI) undergoing in vitro fertilization (IVF), thereby enhancing early treatment decision-making and patient counseling. Materials and Methods: A retrospective analysis was conducted on 145 couples diagnosed with UI and treated at a single-center IVF clinic. Live birth data were not available; therefore, CP was used as the primary outcome. Demographic, clinical, and laboratory parameters were collected, and five ML algorithms—light gradient boosting machine (LGBM), random forest, logistic regression, extra trees classifier, and eXtreme gradient boosting—were applied to predict CP outcomes. Model performance was assessed using the area under the receiver operating characteristic curve (ROC-AUC), accuracy, sensitivity, and specificity. Permutation-based feature importance analysis was performed to identify key predictive variables. Results: Among the evaluated models, the LGBM model achieved the highest test-set ROC-AUC (0.712) and an accuracy of 65.2%. Given the small test sample and the lack of external validation, these findings should be interpreted as exploratory. Variables receiving the highest permutation feature-importance scores included total gonadotropin dose, initial gonadotropin dose, total sperm count, progressive motile sperm count, and infertility duration. These findings should be interpreted as exploratory and do not establish that these variables are independent predictors of CP. Conclusion: This study presents the first ML-based approach tailored to predicting CP outcomes in couples with UI undergoing IVF. The results highlight the potential of artificial intelligence to inform personalized reproductive care. These exploratory findings demonstrate the feasibility of applying ML methods in UI. Larger prospective multicenter studies are required to determine whether clinically useful prediction models can be developed.",
+      "authors": "Kaya, Yeliz\n                Aydın, Yunus\n                Kaya, Coşkun\n                Tahta, Tuğba\n                Çelik, Özer\n                Karabıçak, Şermin Özkaya\n                Eskişehir Osmangazi University Faculty of Health Sciences, Department of Obstetrics and Gynecology Nursing, Eskişehir, Türkiye\n                Denizli Özel Sağlık Hospital IVF Center, Denizli, Türkiye\n                University of Health Sciences Türkiye, Eskişehir City Hospital, Department of Urology, Eskişehir, Türkiye\n                Ankara Medipol University Faculty of Health Sciences, Department of Midwifery, Ankara, Türkiye\n                Vocational School of Information Technologies, Anadolu University, Eskişehir, Türkiye",
+      "journal": "Turkish Journal of Obstetrics & Gynecology",
+      "pub_date": "Dec2",
+      "doi": "",
+      "pubmed_url": "https://scholar.google.com/scholar?q=Machine%20learning%20prediction%20of%20IVF%20outcomes%20in%20unexplained%20infertility.",
+      "source": "CINAHL",
+      "summary": "Researchers studied 145 couples with unexplained infertility at a single IVF clinic, testing five machine learning models to predict clinical pregnancy outcomes. The best model (LGBM) reached modest accuracy (65.2%), with gonadotropin doses, sperm counts, and infertility duration ranking as top predictive features. The authors stress these are exploratory findings needing larger, multicenter validation before any clinical use.",
+      "flags": [],
+      "topic": "Clinical Decision Support",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "cinahl:24",
+      "title": "Mapping the digital evolution: a scoping review of technology-mediated reflective practice tools in nursing education and their links to foundational learning outcomes.",
+      "abstract": "Background: The digital transformation of nursing education requires understanding how technology reshapes reflective practice. Technology-mediated reflective practice (TMRP) tools are widely adopted, but their pedagogical applications and links to learning outcomes remain inadequately mapped. The aim of this review is to systematically map TMRP tools in nursing education and analyse their reported connections to foundational learning outcomes. Method: A scoping review guided by JBI methodology and PRISMA-ScR was undertaken. Data sources included: MEDLINE, CINAHL, Scopus, ERIC, PsycINFO and Web of Science (2000–2025). Two reviewers independently screened and extracted data using descriptive statistics and thematic analysis. Results: Sixty-eight studies identified seven TMRP tool categories: e-portfolios, blogs, video debriefing, VR, AR, mobile apps, and AI tools. Implemented across clinical, simulation, and classroom settings, tools were linked to cognitive (critical thinking), affective (professional identity), behavioural (communication), and metacognitive (self-awareness) outcomes. Benefits included accessibility and structured guidance; challenges involved equity, privacy, and educator readiness. Policy-related themes were identified, including the need for infrastructure investment, educator training, and ethical guidelines to support equitable and secure TMRP implementation. Conclusion: TMRP tools support nursing education outcomes, but evidence of long-term clinical impact is limited. Pedagogical intentionality is essential to ensure technology deepens rather than merely digitises reflection.",
+      "authors": "Aqtam, Ibrahim\n                Ayed, Ahmad\n                Al-Jabri, Mohammed Musaed\n                Shouli, Mustafa\n                Ibn Sina College for Health Professions, Department of Nursing, Nablus University for Vocational and Technical Education, Nablus, Palestine\n                Faculty of Nursing, Arab American University, Jenin, Palestine\n                Assistant Professor, Nursing Department, College of Applied Medical Sciences, Prince Sattam Bin Abdulaziz University, Wadi Addawasir, Saudi Arabia",
+      "journal": "Journal of Research in Nursing",
+      "pub_date": "Dec2",
+      "doi": "",
+      "pubmed_url": "https://scholar.google.com/scholar?q=Mapping%20the%20digital%20evolution%3A%20a%20scoping%20review%20of%20technology-mediated%20reflective%20practice%20tools%20in%20nursing%20education%20and%20their%20links%20to%20foundational%20learning%20outcomes.",
+      "source": "CINAHL",
+      "summary": "This scoping review examined 68 studies on technology-mediated reflective practice tools in nursing education, covering e-portfolios, blogs, video debriefing, VR, AR, mobile apps, and AI tools. These tools linked to cognitive, affective, behavioural, and metacognitive learning outcomes, but long-term clinical impact evidence stayed limited. The findings highlight the need for intentional teaching design, educator training, infrastructure investment, and ethical guidelines when adopting these tools.",
+      "flags": [
+        "population_unclear"
+      ],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    }
+  ]
+}

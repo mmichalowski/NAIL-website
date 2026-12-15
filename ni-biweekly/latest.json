@@ -1,36 +1,37 @@
 {
-  "issue": 11,
-  "filename": "ni-biweekly-2026-11-30.html",
+  "issue": 12,
+  "filename": "ni-biweekly-2026-12-15.html",
   "date_range": {
-    "start": "Nov 16, 2026",
-    "end": "Nov 30, 2026"
+    "start": "Dec 01, 2026",
+    "end": "Dec 15, 2026"
   },
-  "generated_at": "2026-11-30T18:30:23.357711Z",
-  "paper_count": 11,
-  "flag_count": 3,
+  "generated_at": "2026-12-15T00:44:02.846641Z",
+  "paper_count": 39,
+  "flag_count": 22,
   "topic_counts": {
-    "Workforce & Education": 8,
-    "Clinical Decision Support": 1,
-    "AI Methods & Evaluation": 1,
-    "NLP & Generative AI": 1
+    "Clinical Decision Support": 7,
+    "Workforce & Education": 24,
+    "Patient-Facing AI": 2,
+    "NLP & Generative AI": 3,
+    "AI Ethics & Governance": 3
   },
-  "teaser": "This issue centers on nurse readiness for AI, with surveys of primary care nurses, Chinese registered nurses, new nurses at tertiary hospitals, and nursing faculty in Kazakhstan all examining attitudes, training gaps, and digital competence. A related thread looks at nursing students, with one study linking AI anxiety to career stress and another gathering student views on a clinical transition program. Beyond workforce questions, single papers test an LLM-powered simulated patient for triage training, a transformer model guiding psychiatric treatment strategies, machine learning for predicting postoperative shivering, and LLMs assisting qualitative coding in health research.",
+  "teaser": "This issue is dominated by workforce and education papers, with 24 of 39 studies covering nursing student and nurse attitudes toward AI, literacy frameworks, and curriculum design. Several surveys link AI anxiety, digital leadership, and self-efficacy to career stress or critical thinking. A second thread covers clinical decision support tools, including predictive models for falls, fatigue, dysphagia care, and reverse triage, most still needing external validation. A smaller set of papers examines patient-facing chatbots for diabetes education and cancer pain, alongside ethics papers on shadow AI and authorship accountability.",
   "themes": [
     {
-      "name": "Nurse and faculty AI readiness",
-      "count": 5
+      "name": "Nurse and student attitudes toward AI",
+      "count": 11
     },
     {
-      "name": "Nursing student experience and training",
-      "count": 3
+      "name": "Curriculum and competency frameworks for AI literacy",
+      "count": 13
     },
     {
-      "name": "AI models for clinical prediction and decision support",
-      "count": 2
+      "name": "Predictive and decision-support models in clinical care",
+      "count": 8
     },
     {
-      "name": "LLMs in research and education tools",
-      "count": 1
+      "name": "Governance, ethics, and accountability for AI use",
+      "count": 4
     }
   ]
 }

@@ -1,37 +1,36 @@
 {
-  "issue": 12,
-  "filename": "ni-biweekly-2026-12-15.html",
+  "issue": 13,
+  "filename": "ni-biweekly-2026-12-28.html",
   "date_range": {
-    "start": "Dec 01, 2026",
-    "end": "Dec 15, 2026"
+    "start": "Dec 14, 2026",
+    "end": "Dec 28, 2026"
   },
-  "generated_at": "2026-12-15T00:44:02.846641Z",
-  "paper_count": 39,
-  "flag_count": 22,
+  "generated_at": "2026-12-28T15:41:58.501342Z",
+  "paper_count": 7,
+  "flag_count": 3,
   "topic_counts": {
-    "Clinical Decision Support": 7,
-    "Workforce & Education": 24,
-    "Patient-Facing AI": 2,
-    "NLP & Generative AI": 3,
-    "AI Ethics & Governance": 3
+    "Workforce & Education": 4,
+    "Patient-Facing AI": 1,
+    "AI Ethics & Governance": 1,
+    "Clinical Decision Support": 1
   },
-  "teaser": "This issue is dominated by workforce and education papers, with 24 of 39 studies covering nursing student and nurse attitudes toward AI, literacy frameworks, and curriculum design. Several surveys link AI anxiety, digital leadership, and self-efficacy to career stress or critical thinking. A second thread covers clinical decision support tools, including predictive models for falls, fatigue, dysphagia care, and reverse triage, most still needing external validation. A smaller set of papers examines patient-facing chatbots for diabetes education and cancer pain, alongside ethics papers on shadow AI and authorship accountability.",
+  "teaser": "This issue centers on workforce and education, with four of seven papers covering nursing students and nurses navigating AI. Studies describe how AI dependence relates to lower self-reported practice readiness, how AI anxiety relates to readiness through attitudes, and how clinical placement students vary in GenAI use by profession and self-perceived maturity. A second thread examines governance gaps, where nurses improvise privacy workarounds for shadow and institutional AI tools without written rules. A smaller thread covers patient-facing AI, finding generative responses on comorbid hypertension and diabetes easier to understand than to act on.",
   "themes": [
     {
-      "name": "Nurse and student attitudes toward AI",
-      "count": 11
+      "name": "AI attitudes and readiness among nursing students and nurses",
+      "count": 3
     },
     {
-      "name": "Curriculum and competency frameworks for AI literacy",
-      "count": 13
+      "name": "Governance and oversight gaps in AI use",
+      "count": 2
     },
     {
-      "name": "Predictive and decision-support models in clinical care",
-      "count": 8
+      "name": "Nursing education design",
+      "count": 1
     },
     {
-      "name": "Governance, ethics, and accountability for AI use",
-      "count": 4
+      "name": "Decision support tool development",
+      "count": 1
     }
   ]
 }

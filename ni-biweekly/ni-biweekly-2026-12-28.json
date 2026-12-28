@@ -1,0 +1,190 @@
+{
+  "issue": 13,
+  "generated_at": "2026-12-28T15:41:58.501342Z",
+  "date_range": {
+    "start": "Dec 14, 2026",
+    "end": "Dec 28, 2026"
+  },
+  "paper_count": 7,
+  "config": {
+    "sources": [
+      "pubmed",
+      "cinahl"
+    ],
+    "summary_style": "2-3_sentences",
+    "topics": [
+      "Clinical Decision Support",
+      "NLP & Generative AI",
+      "AI Ethics & Governance",
+      "EHR & Workflows",
+      "Workforce & Education",
+      "Patient-Facing AI",
+      "AI Methods & Evaluation",
+      "Other / Unclassified"
+    ],
+    "_comment": "NAIL Digest config — generated from AINurse-26 audience votes, July 10 2026",
+    "_sources_note": "Options: 'pubmed', 'arxiv', 'medrxiv', 'cinahl' ",
+    "_summary_style_note": "Options: '1_sentence' | '2-3_sentences' | 'structured' | 'ai_decides'",
+    "_topics_note": "Remove any topic to exclude it."
+  },
+  "synthesis": {
+    "overview": [
+      "This issue centers on workforce and education, with four of seven papers covering nursing students and nurses navigating AI. Studies describe how AI dependence relates to lower self-reported practice readiness, how AI anxiety relates to readiness through attitudes, and how clinical placement students vary in GenAI use by profession and self-perceived maturity. A second thread examines governance gaps, where nurses improvise privacy workarounds for shadow and institutional AI tools without written rules. A smaller thread covers patient-facing AI, finding generative responses on comorbid hypertension and diabetes easier to understand than to act on.",
+      "Papers dropped sharply to 7 this issue, down from 39. Workforce & Education remains the leading topic, as it was last issue, though its count fell from 24 to 4. Patient-Facing AI's share rose while NLP & Generative AI, present last issue with 3 papers, is absent here. Clinical Decision Support continues with one protocol paper on nurse-led early mobilization support, down from 7 last issue. AI Ethics & Governance continues with one paper on shadow AI, consistent with last issue's shadow AI and authorship coverage."
+    ],
+    "themes": [
+      {
+        "name": "AI attitudes and readiness among nursing students and nurses",
+        "paper_ids": [
+          "43228426",
+          "cinahl:5",
+          "43204772"
+        ]
+      },
+      {
+        "name": "Governance and oversight gaps in AI use",
+        "paper_ids": [
+          "43226747",
+          "43227311"
+        ]
+      },
+      {
+        "name": "Nursing education design",
+        "paper_ids": [
+          "cinahl:22"
+        ]
+      },
+      {
+        "name": "Decision support tool development",
+        "paper_ids": [
+          "43204598"
+        ]
+      }
+    ],
+    "deltas": {
+      "prev_issue": 12,
+      "papers": 7,
+      "papers_delta": -32,
+      "leading_topic": "Workforce & Education",
+      "prev_leading_topic": "Workforce & Education",
+      "rising_topic": "Patient-Facing AI",
+      "rising_pp": 9,
+      "falling_topic": "NLP & Generative AI",
+      "falling_pp": -8,
+      "flagged": 3,
+      "flagged_delta": -19
+    },
+    "generated_at": "2026-12-28T15:41:58.501191Z",
+    "model": "claude-sonnet-5"
+  },
+  "papers": [
+    {
+      "pmid": "43228426",
+      "title": "Is dependence on artificial intelligence associated with nursing practice readiness among final-year nursing students? A cross-sectional study in Turkey.",
+      "abstract": "To examine the association between dependence on artificial intelligence (AI) and nursing practice readiness among final-year undergraduate nursing students. Cross-sectional descriptive design. Undergraduate nursing education settings across multiple nursing faculties in Turkey. A total of 169 students responded to the survey. After excluding 8 respondents who did not meet the eligibility criteria, 161 final-year undergraduate nursing students were included in the analysis. Participants were students in the final semester of nursing programmes and were recruited using convenience and snowball sampling through email and social media. The sample comprised 137 female students (85.1%) and 24 male students (14.9%). The primary outcome was nursing practice readiness, measured using the Nursing Practice Readiness Scale. The key explanatory variable was dependence on AI, measured using the Dependence on Artificial Intelligence Scale. Sociodemographic and practice-related characteristics, including age, gender, grade point average, weekly clinical practice hours and AI use patterns, were also measured. Participants had a mean age of 22.26 years (SD 1.20), reported a mean of 29.75 weekly clinical practice hours (SD 9.08) and a mean daily AI use of 1.46 hours (SD 1.43). Students reported frequent AI use and positive perceptions of its value for clinical practice. Nursing practice readiness was negatively correlated with AI dependence (r=-0.21, p=0.008). In adjusted multiple linear regression, higher AI dependence was associated with lower nursing practice readiness (B=-0.98, 95% CI -1.28 to -0.68, p<0.001). In this cross-sectional sample, greater dependence on AI showed a small negative association with self-reported nursing practice readiness among final-year nursing students in Turkey. Causality cannot be inferred. If confirmed in longitudinal studies, these findings suggest that nursing educators may wish to promote balanced and critical use of AI tools that supports, rather than replaces, the development of independent clinical decision-making skills.",
+      "authors": "Baris VK, Baris E, Tas Arslan F",
+      "journal": "BMJ open",
+      "pub_date": "Dec 2026",
+      "doi": "10.1136/bmjopen-2026-124858",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43228426/",
+      "summary": "This cross-sectional study surveyed 161 final-year nursing students in Turkey to examine how AI dependence relates to nursing practice readiness. Greater AI dependence was linked to lower self-reported practice readiness, though the small association does not show cause and effect. The authors suggest nursing educators may want to encourage balanced, critical AI use that supports rather than replaces clinical decision-making skills.",
+      "flags": [],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "43227311",
+      "title": "Quality, Understandability, Actionability, and Readability of Generative AI Patient Education for Comorbid Hypertension and Diabetes: Cross-Sectional Benchmarking Study.",
+      "abstract": "Patients with comorbid hypertension and diabetes require sustained self-management support. Generative AI (GenAI) may support patient education, but the quality, readability, understandability, and actionability of its outputs remain insufficiently characterized. This study aimed to compare patient education materials generated by 16 GenAI platforms for patients with comorbid hypertension and diabetes. Eighty guideline-based English-language questions were submitted to 16 GenAI platforms (1280 responses). Two blinded raters assessed understandability, actionability, and quality using the Patient Education Materials Assessment Tool for Printable Materials (PEMAT-P), 36-Item Ensuring Quality Information for Patients (EQIP-36), and the Global Quality Score (GQS); 6 readability formulas and 1 modified weighted-word score assessed readability and lexical complexity. Analyses included question-matched Friedman and Holm-adjusted pairwise tests, correlations, a regularized network, and 7-indicator Gaussian mixture latent profile analysis. Median understandability and actionability were 75.0 and 20.0, respectively. Platform differences were significant for Patient Education Materials Assessment Tool for Printable Materials-Understandability (PEMAT-P-U), Patient Education Materials Assessment Tool for Printable Materials-Actionability (PEMAT-P-A), and EQIP-36 (all Holm-adjusted P<.001); 49 of 120 actionability and 80 of 120 EQIP-36 pairwise comparisons remained significant. The network showed positive conditional associations of EQIP-36 with word count (0.457) and actionability (0.435). The 4-class solution was dominated by GQS: profile 2 contained all 378 (29.5%) responses rated ≤3, profile 4 contained all 124 (9.7%) rated 5, and profiles 1 and 3 split the 778 responses rated 4 into 281 (22.0%) and 497 (38.8%) texts, respectively, with differing lengths and patient education scores. GenAI patient education responses showed greater understandability than actionability and varied substantially across platforms. Network associations were noncausal, and the 4 profiles were GQS-dominated descriptive groupings rather than independently established multidimensional latent types. Clinical accuracy and safety were not independently assessed. Patient-facing use should prioritize actionable, health-literacy-sensitive information and appropriate clinical oversight.",
+      "authors": "Wang Z, Li X, Li M, Zhang Z",
+      "journal": "JMIR medical informatics",
+      "pub_date": "Dec 2026",
+      "doi": "10.2196/102327",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43227311/",
+      "summary": "Researchers tested 16 generative AI platforms by asking 80 guideline-based questions about managing comorbid hypertension and diabetes, then scored the 1,280 responses for quality, readability, understandability, and actionability. Responses were easier to understand than to act on, and quality varied widely across platforms. Nursing informatics teams should note that AI-generated patient education needs stronger actionability and clinical oversight before use with patients.",
+      "flags": [
+        "population_unclear"
+      ],
+      "topic": "Patient-Facing AI",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "43226747",
+      "title": "Shadow AI and Patient-Data Governance in Hospital Nursing: Multistakeholder Qualitative Study Using the Theory of Workarounds.",
+      "abstract": "Generative AI reaches hospital nursing through 2 channels: consumer tools on staff members' personal devices and institutionally deployed models. Consumer tools used for work without institutional provision or oversight constitute shadow AI and carry patient data risks that existing governance was not designed to detect; how either is governed is underexplored. This study aimed to examine how the 2 AI ecosystems coexist in hospital nursing, what privacy and authority risks arise at their boundary, and through what workarounds and controls frontline and institutional actors manage those risks. This focused analysis of a multistakeholder interpretive description study used the theory of workarounds as its sensitizing lens. Semistructured interviews were conducted in February 2026 with 32 participants from 13 tertiary grade A hospitals in Zhejiang Province, China: 15 nursing interns, 5 clinical preceptors, 4 head nurses, 5 nursing administrators, 2 IT staff, and 1 quality management officer; ward-level and institutional accounts came from a few hospitals. Transcripts were analyzed by theory-informed abductive thematic analysis: coding around 4 strands drawn from the theory, inductive theme development within each strand, and second-author review of all coding. Six themes were identified: (1) Two ecosystems, 1 governance void: clinical workstations were isolated from the internet, so everyday generative AI use moved to personal phones; deployed tools were narrow, little used in nursing, and not always known to governance staff; and no written rule for either channel was described. (2) Improvised privacy workarounds at the frontline: records were copied instead of downloaded, pages photographed only in part, and identifying details removed before a chatbot was queried; they were passed on orally and applied unevenly. (3) Institution-side containment and its gaps: locally deployed models and stand-alone modules were described as keeping patient data inside the hospital; inside them, interns used preceptors' accounts, and audit logs recorded users but not content. (4) Institutional endorsement and perceived authority: participants read institutional deployment as a sign that outputs had been verified, although none was visible to them. (5) AI-assisted patient education content without a review rule: participants described official channel review and 1 ward's collective review of AI-derived content but no documented procedure specific to AI-assisted content. (6) Governance by mouth: no written rule on AI use was described; participants cited unresolved responsibility for AI-related errors, doubt that AI needed its own rule, and competing priorities. Where written rules were absent, improvised frontline practices stood in for the governance of patient data, and institutional containment had gaps of its own. Frontline practices indicate where governance is needed but are not adequate safeguards. Five candidate governance levers (source control, verification, audit and traceability, privacy, and copyright and labeling) are offered as tentative propositions for evaluation.",
+      "authors": "Zhang J, Lin Q, Niu Y, Li L, Tian L",
+      "journal": "Journal of medical Internet research",
+      "pub_date": "Dec 2026",
+      "doi": "10.2196/109146",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43226747/",
+      "summary": "Researchers interviewed 32 nurses, educators, and IT/administrative staff across 13 hospitals in Zhejiang Province, China, about how personal (shadow) and institutional generative AI tools are used and governed in nursing. They found no written rules for either tool type; nurses improvised privacy workarounds, and institutional deployment created a false sense of verified, safe outputs. This highlights gaps nursing informatics governance must address as AI use spreads informally into clinical workflows.",
+      "flags": [],
+      "topic": "AI Ethics & Governance",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "43204772",
+      "title": "Profiles of Generative AI Use and Perceptions Among Health Professional Students During Clinical Placements: Secondary Analysis of a Cross-Sectional Online Survey.",
+      "abstract": "Generative AI (GenAI) is increasingly used by health professional students during clinical placements. Descriptive reports, including an earlier report of the survey analyzed here, document overall adoption, task patterns, and item-level perceptions, but do not specify which dimensions of use and perception are associated with self-perceived GenAI maturity, differ by health profession, or are broadly shared. Distinguishing these dimensions is necessary to design curricula combining shared and profession-adapted components. This study aimed to examine whether, and how, students' use and perceptions of GenAI during clinical placements were associated with self-perceived GenAI maturity and health profession after adjustment. We conducted a cross-sectional secondary analysis of a previously reported web-based survey of 388 medicine, pharmacy, nursing, midwifery, and physiotherapy students at Université Grenoble Alpes (July-September 2025). The main explanatory variables were self-perceived GenAI maturity, modeled as an ordinal 4-level index, and health profession. Outcomes reported GenAI use, 5 exploratory composite perception indices, and 5 sentinel items. Logistic regression (use) and ordinary least squares regression with heteroskedasticity-consistent type 3 (HC3) robust variance estimators (composites) were adjusted for health profession, gender, training cycle, and maturity as appropriate. Holm correction was applied within 2 prespecified families (5 maturity effects; 20 profession contrasts). Overall, 204 of 388 respondents (52.6%) reported GenAI use during clinical placements. Each 1-level increase in self-perceived maturity was associated with higher odds of use (adjusted odds ratio 2.76, 95% CI 1.95-3.90; P<.001), with adjusted predicted probabilities rising from 17.7% (minimal maturity) to 80.4% (high maturity). Across the 5 composites, maturity remained associated after the Holm correction with practical/informational benefits (β=0.165, 95% CI 0.052-0.278; Holm P=.02) and operational governance (β=0.122, 95% CI 0.043-0.201; Holm P=.01), although governance scores were low overall (mean 1.72, SD 0.52; scale 1-4); the association with clinical benefits did not survive correction. The health profession was not associated with reported use after adjustment, but adjusted practical/informational and clinical benefit scores were lower among nursing than medicine students (both Holm P=.02). Professional/cognitive risks showed no clear adjusted differentiation. Confidentiality concerns and support for informing patients about AI use were widely endorsed; uncertainty about ethical legitimacy remained substantial. GenAI use and perceptions followed partly distinct adjusted patterns: reported use, practical/informational benefits, and operational governance were associated with self-perceived maturity; selected benefit perceptions differed by health profession; and professional/cognitive risks and key ethical concerns were broadly endorsed across profiles. Because self-perceived maturity reflects perceived readiness, not demonstrated competence, and this analysis was cross-sectional and exploratory, these findings are associative. GenAI curricula may therefore combine a common interprofessional foundation, progression adapted to perceived preparedness, and profession-specific activities, supported by supervisor training and institutional governance, which student readiness cannot replace.",
+      "authors": "Kotzki S, Gauthier K, Minoves M, Vuillerme N",
+      "journal": "JMIR medical education",
+      "pub_date": "Dec 2026",
+      "doi": "10.2196/103267",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43204772/",
+      "summary": "This cross-sectional survey of 388 medicine, pharmacy, nursing, midwifery, and physiotherapy students at a French university examined how self-perceived GenAI maturity and health profession relate to GenAI use during clinical placements. Higher maturity predicted higher odds of use and stronger practical/governance perception scores; nursing students reported lower benefit scores than medicine students, while risk and ethical concerns were widely shared. Findings suggest nursing informatics curricula may need both common and profession-specific GenAI training.",
+      "flags": [],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "43204598",
+      "title": "Development and evaluation of a nurse-led clinical decision support system for early mobilization in critically ill adults: A quasi-experimental study protocol.",
+      "abstract": "Intensive care unit-acquired weakness (ICU-AW) is a prevalent complication in critically ill patients and is closely associated with impaired long-term quality of life. However, the implementation of early mobilization in routine ICU practice remains hindered by multiple barriers. This study aims to design, develop, and evaluate an ICU nurse-led early mobilization clinical decision support system (EM-CDSS) to facilitate informed mobilization decision-making, prevent ICU-AW, and promote the uptake of early mobilization. This protocol describes a non-concurrent, controlled before-and-after quasi-experimental study to be conducted in a tertiary hospital in western China. The EM-CDSS is developed through evidence synthesis, expert consultation, and iterative prototyping and is integrated into the existing electronic nursing documentation workflow. A total of 154 eligible adult ICU patients, excluding those admitted following cardiac surgery, will be enrolled. Patients in the intervention cohort will receive EM-CDSS-guided early mobilization, whereas those in the control cohort will receive standard nursing care. The primary outcome will be the incidence of ICU-AW. Secondary outcomes will include ICU length of stay, hospital length of stay, duration of mechanical ventilation, number of out-of-bed mobilization sessions, ICU mortality, serious adverse events, activities of daily living, and quality of life. System usability will also be assessed. Data will be analyzed using SPSS version 29.0. This study will evaluate the usability of the EM-CDSS and examine its potential impact on early mobilization decision-making, the incidence of ICU-AW, and other clinical outcomes. The findings may provide practical evidence to support the implementation of early mobilization and improve clinical outcomes in critically ill patients. ChiCTR2500115095 (Chinese Clinical Trial Registry).",
+      "authors": "Xu X, Zhang C, Yu X, Wang G, Lv L, Ji Y et al.",
+      "journal": "PloS one",
+      "pub_date": "2026",
+      "doi": "10.1371/journal.pone.0364632",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43204598/",
+      "summary": "This study describes a protocol testing a nurse-led clinical decision support system (EM-CDSS) to guide early mobilization in ICU patients at a tertiary hospital in western China. The system will be built through evidence review and expert input, then tested in 154 patients comparing EM-CDSS-guided care to standard care, measuring ICU-acquired weakness and other outcomes. Results could help inform how nursing informatics tools support early mobilization decisions in critical care.",
+      "flags": [
+        "in_progress"
+      ],
+      "topic": "Clinical Decision Support",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "cinahl:5",
+      "title": "The Impact of Artificial Intelligence Anxiety on Nurses' Attitudes Toward AI and AI Readiness: A Cross‐Sectional Study.",
+      "abstract": "Aim: This study explored the mediating role of artificial intelligence (AI) attitudes in the relationship between AI anxiety and AI readiness among Chinese nurses. Methods: A cross‐sectional research design was adopted. From February 27 to March 27 2026, 14,138 nurses across China were recruited using convenience sampling. Data were collected using a general information questionnaire, Medical Student Artificial Intelligence Readiness Scale (MAIRS), Artificial Intelligence Anxiety Scale (AIAS), and Attitudes Toward Artificial Intelligence in Nursing Scale (ASUAITIN). A mediating model was constructed and tested using the PROCESS v4.0 plugin in SPSS 26.0. Results: The scores for AI readiness, AI anxiety, and attitudes toward AI in nursing were 75.90 ± 17.29, 85.64 ± 30.94, and 50.58 ± 10.19, respectively. Correlation analysis showed that AI readiness was positively correlated with both AI anxiety and AI attitudes, and AI anxiety was positively correlated with AI attitudes. AI attitudes partially mediated the relationship between AI anxiety and AI readiness. After controlling for age, the indirect effect through AI attitudes was 0.204 (95% CI: [0.193, 0.215]), whereas the adjusted direct effect of AI anxiety on AI readiness was negative (−0.107). The opposite signs of the direct and indirect effects, together with a positive zero‐order correlation between anxiety and readiness (r = 0.174), indicate a suppression pattern in which the indirect pathway through attitudes was larger in magnitude than the negative direct pathway. Conclusion: Nurses' attitudes toward AI serve as a key mediating mechanism in the association between AI anxiety and AI readiness. Although the zero‐order correlation between anxiety and readiness was positive, the adjusted direct association was negative, while the indirect pathway through attitudes was positive, indicating a suppression pattern. Interventions that address attitudes may therefore be more effective than those focusing solely on technical training. Implications for the Profession: Nursing managers should consider attitude‐focused interventions, such as cognitive restructuring and participatory system design, as a potential pathway for reducing the negative direct association between AI anxiety and AI readiness. Impact: This study highlights that nurses' attitudes toward AI may function as a psychological pathway linking AI anxiety to AI readiness, providing evidence for developing human‐centred AI implementation strategies in nursing practice. Reporting Method: This study used the Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) checklist.",
+      "authors": "Guo, Zixin\n                Xia, Nan\n                Zhang, Yan\n                Zhang, Xinyu\n                Yang, Qiaoyu\n                Huang, Qian\n                Wang, Xin\n                Sun, Lulu\n                Qu, Lixia\n                Xu, Huiping\n                Nursing Department, Nantong First People's Hospital, Nantong 226000,, China, nt2191.com\n                Sau Po Centre on Ageing, The University of Hong Kong, Hong Kong 999077,, China, hku.hk\n                School of Nursing and Health, Zhengzhou University, Zhengzhou 450001,, China, zzu.edu.cn\n                The First Affiliated Hospital of Zhengzhou University, Zhengzhou 450052,, China, zzu.edu.cn\n                Henan Cancer Hospital, Zhengzhou 450008,, China, zzu.edu.cn\n                Chinese Nursing Association of Information Department, Beijing 100010,, China",
+      "journal": "Journal of Nursing Management",
+      "pub_date": "12/2",
+      "doi": "",
+      "pubmed_url": "https://scholar.google.com/scholar?q=The%20Impact%20of%20Artificial%20Intelligence%20Anxiety%20on%20Nurses%27%20Attitudes%20Toward%20AI%20and%20AI%20Readiness%3A%20A%20Cross%E2%80%90Sectional%20Study.",
+      "source": "CINAHL",
+      "summary": "This cross-sectional study surveyed 14,138 nurses across China to examine how AI anxiety relates to AI readiness, and whether attitudes toward AI play a role. Attitudes partially mediated this link, showing a suppression pattern: the direct effect of anxiety on readiness was negative, while the indirect effect through attitudes was positive and larger. This suggests attitude-focused interventions, not just technical training, may better support nurses' AI readiness.",
+      "flags": [],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    },
+    {
+      "pmid": "cinahl:22",
+      "title": "The Prodigals of Pedagogy: Exploring the Impact of Learner Content Saturation in Nursing Education.",
+      "abstract": "Learner saturation in nursing education can be misinterpreted by nursing educators as nursing students disengaging from academic rigor and study. However, the concept of learner saturation underscores the need for clear, purposeful, clinically relevant instruction that prioritizes essential content and fosters inclusive learning environments. Nursing students are not prodigals regarding their learning resistance. Student nurses require learning environments that enable them to apply knowledge effectively in real‐time clinical settings to implement stabilizing and life‐saving nursing care to their patients.",
+      "authors": "Green, Cheryl\n                Luong, Ada Dimino\n                Kaushik, Shashank\n                Abilene Christian University, Abilene Texas,, USA, acu.edu\n                Independent Researcher, Madison Connecticut,, USA",
+      "journal": "Nursing Forum",
+      "pub_date": "12/1",
+      "doi": "",
+      "pubmed_url": "https://scholar.google.com/scholar?q=The%20Prodigals%20of%20Pedagogy%3A%20Exploring%20the%20Impact%20of%20Learner%20Content%20Saturation%20in%20Nursing%20Education.",
+      "source": "CINAHL",
+      "summary": "This paper discusses learner saturation in nursing education, where students may appear disengaged but actually need clearer, more focused, clinically relevant instruction. The authors argue this saturation reflects a need for inclusive learning environments that help students apply knowledge in real-time clinical care. This reframing matters because it encourages educators to address instructional design rather than assume students lack motivation.",
+      "flags": [
+        "population_unclear",
+        "setting_unclear",
+        "abstract_incomplete"
+      ],
+      "topic": "Workforce & Education",
+      "topic_confidence": "high"
+    }
+  ]
+}
